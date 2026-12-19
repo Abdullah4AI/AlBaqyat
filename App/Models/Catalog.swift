@@ -313,6 +313,7 @@ extension String {
             .replacingOccurrences(of: "إ", with: "ا")
             .replacingOccurrences(of: "آ", with: "ا")
             .replacingOccurrences(of: "ى", with: "ي")
+            .replacingOccurrences(of: "ة", with: "ه")
             .trimmingCharacters(in: .whitespacesAndNewlines)
     }
 }

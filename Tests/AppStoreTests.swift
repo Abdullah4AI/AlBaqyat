@@ -122,6 +122,25 @@ final class AppStoreTests: XCTestCase {
         XCTAssertEqual(original, "تَجْرِبَةُ النَّصِّ الأوَّلِ")
     }
 
+    func testSearchTreatsTaMarbutaAndHaAsTheSameLetterInFixtureCatalog() {
+        let catalog = fixtureCatalog()
+
+        XCTAssertEqual(catalog.search("المكتبة").map(\.id), ["sample.free"])
+        XCTAssertEqual(catalog.search("المكتبه").map(\.id), catalog.search("المكتبة").map(\.id))
+    }
+
+    func testSearchTreatsTaMarbutaAndHaAsTheSameLetterInShippedCatalog() throws {
+        let url = try XCTUnwrap(Bundle.main.url(forResource: "catalog", withExtension: "json"))
+        let catalog = try Catalog.load(from: url)
+        let pairs = [("الصلاه", "الصلاة"), ("سوره", "سورة"), ("القيامه", "القيامة"), ("الجنه", "الجنة")]
+
+        for (typedWithHa, spelledWithTa) in pairs {
+            let expected = catalog.search(spelledWithTa).map(\.id)
+            XCTAssertFalse(expected.isEmpty, "\(spelledWithTa) must find records.")
+            XCTAssertEqual(catalog.search(typedWithHa).map(\.id), expected, "\(typedWithHa) must match \(spelledWithTa).")
+        }
+    }
+
     func testCorruptCatalogRelationsAndCountsAreRejected() {
         let fixture = fixtureCatalog()
         let invalidEntry = DhikrEntry(id: "broken", categoryIDs: ["missing"], title: "تجربة",

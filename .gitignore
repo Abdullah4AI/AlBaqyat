@@ -1,0 +1,9 @@
+.tools/
+build/
+.build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+analysis/content/*.realm*
+analysis/content/node_modules/
+analysis/rea/selected-ui.app/

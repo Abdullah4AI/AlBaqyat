@@ -1,0 +1,430 @@
+{
+  "timestampUTC": "2026-10-30T03:01:14.290052+00:00",
+  "environment": {
+    "xcode": "27.1 (27A9275)",
+    "sdk": "iOS 27.1",
+    "deploymentTarget": "iOS 17.0",
+    "signing": "Disabled per command only; project and user signing preserved"
+  },
+  "catalog": {
+    "entries": 887,
+    "categories": 608,
+    "sha256": "dd0eced5005ae38cffe6e4d5f4db2461592e7686b54ce9fe8bdc565426b6af21",
+    "unchanged": true,
+    "displaySelections": 9,
+    "affectedCategories": 6,
+    "sourceRecordsDeleted": 0
+  },
+  "runs": [
+    {
+      "resultBundle": "build/ReaderUpdateFinal.xcresult",
+      "log": "build/reader-update-clean-tests.log",
+      "cleanBuild": true,
+      "unitPassed": 56,
+      "uiPassed": 9,
+      "uiFailed": 1,
+      "resolution": "The only failure was the new auto-scroll test treating Duo vertical navigation rail as a horizontal top bar. Recording confirmed next entry at reading top. Corrected UI geometry assertion; final same scenario passed. No product scrolling change was made for this assertion."
+    },
+    {
+      "resultBundle": "build/ReaderIPadAX5.xcresult",
+      "log": "build/reader-ipad-AX5.log",
+      "device": "iPad Pro 13-inch M5 / iOS 27.0",
+      "appearance": "dark",
+      "textSize": "accessibility-extra-extra-extra-large",
+      "uiPassed": 2,
+      "uiFailed": 0,
+      "scope": "Completion/restored reader and all three languages/four tabs; before native-tab direction refresh correction."
+    },
+    {
+      "resultBundle": "build/ReaderDuoLightFinal.xcresult",
+      "log": "build/reader-duo-light-final.log",
+      "device": "iPhone Duo / iOS 27.1",
+      "appearance": "light",
+      "unitPassed": 56,
+      "uiPassed": 4,
+      "uiFailed": 0,
+      "totalPassed": 60,
+      "scope": "All unit tests, auto-scroll/restored reading, all-language four-tab cleanup, finite and unlimited standalone tasbih background/termination/relaunch."
+    },
+    {
+      "resultBundle": "build/ReaderIPadCopyFinal.xcresult",
+      "log": "build/reader-ipad-copy-final.log",
+      "device": "iPad Pro 13-inch M5 / iOS 27.0",
+      "appearance": "dark",
+      "textSize": "accessibility-extra-extra-extra-large",
+      "uiPassed": 1,
+      "uiFailed": 0,
+      "scope": "Final source: all three languages/four tabs. 12 screenshot attachments, visually checked for correct nonmirrored English/French tab labels."
+    }
+  ],
+  "newTests": {
+    "unit": 9,
+    "ui": 4,
+    "uniquePassingUIScenariosAcrossRuns": 11
+  },
+  "warnings": {
+    "build/reader-update-clean-tests.log": {
+      "sha256": "31fcac5eeccffd42ef2e2dd3064b491b3e155fd54bd924f748ae16f7e8f40932",
+      "warnings": [
+        "2026-10-30 05:38:24.076 appintentsmetadataprocessor[23928:561753] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:38:24.318 appintentsmetadataprocessor[23935:561800] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:38:24.515 appintentsmetadataprocessor[23950:561868] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    },
+    "build/reader-ipad-AX5.log": {
+      "sha256": "c8c84383ce751f8f742a8adbe6c46a533c9e31a767f8a8398ec31c8b62eb9d04",
+      "warnings": [
+        "2026-10-30 05:47:58.808 appintentsmetadataprocessor[25971:610966] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:47:59.014 appintentsmetadataprocessor[25978:611009] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:47:59.181 appintentsmetadataprocessor[25987:611047] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    },
+    "build/reader-duo-light-final.log": {
+      "sha256": "e94b5de17feaef70a10c58d2980d8dbaf9f40249928a7f9906bb37fd9953112d",
+      "warnings": [
+        "2026-10-30 05:53:30.557 appintentsmetadataprocessor[26639:632399] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:53:30.747 appintentsmetadataprocessor[26645:632432] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:53:30.882 appintentsmetadataprocessor[26651:632463] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    },
+    "build/reader-ipad-copy-final.log": {
+      "sha256": "ccd697a15f85df89db89bbb397c6b1b09c23a782cc9f09a10a85870e5268805f",
+      "warnings": [
+        "2026-10-30 05:54:00.144 appintentsmetadataprocessor[26731:634879] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:54:00.735 appintentsmetadataprocessor[26743:634988] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 05:54:00.874 appintentsmetadataprocessor[26749:635019] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    }
+  },
+  "sourceAndConfigurationHashes": {
+    "App/BaqyatApp.swift": {
+      "before": "f7a609ae6f8e35fb8ea0ea9d20b84af5ff454164cd6a07b9b4f0d04d14d8f08b",
+      "after": "f7a609ae6f8e35fb8ea0ea9d20b84af5ff454164cd6a07b9b4f0d04d14d8f08b",
+      "unchanged": true
+    },
+    "App/AppRootView.swift": {
+      "before": "88c0dfa8704e8ef3b5f63b99d459697ace623f5f810f69ba09baac608d20613d",
+      "after": "959fb64e2cd3868f166f824c0b731a6538a1fb1faab9da8ba7eef147273bcfc5",
+      "unchanged": false
+    },
+    "App/Resources/catalog.json": {
+      "before": "dd0eced5005ae38cffe6e4d5f4db2461592e7686b54ce9fe8bdc565426b6af21",
+      "after": "dd0eced5005ae38cffe6e4d5f4db2461592e7686b54ce9fe8bdc565426b6af21",
+      "unchanged": true
+    },
+    "App/Resources/ar.lproj/InfoPlist.strings": {
+      "before": "1ac8336cea95851b8fbce2c77e25eb7a0d7deec9df057874af05dfb8e5992c93",
+      "after": "1ac8336cea95851b8fbce2c77e25eb7a0d7deec9df057874af05dfb8e5992c93",
+      "unchanged": true
+    },
+    "App/Resources/en.lproj/InfoPlist.strings": {
+      "before": "c9723695e25cd1346fc2377758141ec5c4fa2981f6b44bdfeb6ac946405a54fd",
+      "after": "c9723695e25cd1346fc2377758141ec5c4fa2981f6b44bdfeb6ac946405a54fd",
+      "unchanged": true
+    },
+    "App/Resources/Assets.xcassets/Contents.json": {
+      "before": "6010961788ed0e253df9560955af0ae8f39541e3fc31edaabb398d7e80dd953f",
+      "after": "6010961788ed0e253df9560955af0ae8f39541e3fc31edaabb398d7e80dd953f",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/icon.json": {
+      "before": "9f85f50e1949563ad75f7a25bbedea6a89d494b67c7b23a8f8104843143e98e3",
+      "after": "9f85f50e1949563ad75f7a25bbedea6a89d494b67c7b23a8f8104843143e98e3",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/Assets/01-Remembrance.svg": {
+      "before": "3dbd9410e33d28a01740db7dd6b39e689520940dcc827b3d84fcc9ac8a9f3dd3",
+      "after": "3dbd9410e33d28a01740db7dd6b39e689520940dcc827b3d84fcc9ac8a9f3dd3",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/Assets/03-Continuity.svg": {
+      "before": "d244979a0f4d7cf239bf2066351f917ec803ed9e16be32712b47ba9b3d33bb1e",
+      "after": "d244979a0f4d7cf239bf2066351f917ec803ed9e16be32712b47ba9b3d33bb1e",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/Assets/02-Growth.svg": {
+      "before": "e11d1f4f6cbb49175f99ddbee7512fc5b6210a159d4b5dbb98f311a60cf29939",
+      "after": "e11d1f4f6cbb49175f99ddbee7512fc5b6210a159d4b5dbb98f311a60cf29939",
+      "unchanged": true
+    },
+    "App/Resources/fr.lproj/InfoPlist.strings": {
+      "before": "c9723695e25cd1346fc2377758141ec5c4fa2981f6b44bdfeb6ac946405a54fd",
+      "after": "c9723695e25cd1346fc2377758141ec5c4fa2981f6b44bdfeb6ac946405a54fd",
+      "unchanged": true
+    },
+    "App/Features/SettingsView.swift": {
+      "before": "3facf7958474aa5c994a907c59a7e9d0bb3779d25001d861e16cb9a9f8586de3",
+      "after": "727e222f635e74216e28a12c0c4d484798589f01954bab52f8fbb0568bf27ba6",
+      "unchanged": false
+    },
+    "App/Features/ReaderView.swift": {
+      "before": "c16b4b7a8df1e61f49168a394f04c39e79fc6a7dce7e9ffc5fe5770100f4c812",
+      "after": "20eadebc374b4fe2fea5f85e751e44fb9f5347c80f3871579a0c0141200134f2",
+      "unchanged": false
+    },
+    "App/Features/TasbihView.swift": {
+      "before": "ce1b2b8c0c12bba3a6bf9b60c6403b1c05ef330597acafc23a47922d6214d7b9",
+      "after": "de7b87a2f114b2b45aa67202ecef1c6d0b2b487537a3736bad1fd503699e486e",
+      "unchanged": false
+    },
+    "App/Features/ProgressViewScreen.swift": {
+      "before": "689ef110af3465d9ba0beea666d4aaaff2ccffacad11d751eb6b2327badc6730",
+      "after": "80e41c0d1b6e1fa514c94777f94ea33bc1ff477da59f6a7d59fd9ca6de8fb2a8",
+      "unchanged": false
+    },
+    "App/Features/ImageShareView.swift": {
+      "before": "b7ac77995353ac7dc54111e0f4adbdc4f64309a13b62807953f40d465d1c045b",
+      "after": "3bfbf1ba4a2e58b3cb43d26a0881050e67ad483feea6e5596b900fa2c509ff7e",
+      "unchanged": false
+    },
+    "App/Features/LibraryView.swift": {
+      "before": "eb4699e558ee7bb91048472a0344d1cfe8845eadf01eb074d59c24d2b8e329e1",
+      "after": "628353ccca4df90f35db25a1096ae2c0df0227f579d4b34988706fbfe16a8960",
+      "unchanged": false
+    },
+    "App/Models/AppLanguage.swift": {
+      "before": "a3e4d85c3afad35fec3b11f184b6614e7a07b6b87bf014bee6f3c720cee94f06",
+      "after": "a3e4d85c3afad35fec3b11f184b6614e7a07b6b87bf014bee6f3c720cee94f06",
+      "unchanged": true
+    },
+    "App/Models/Catalog.swift": {
+      "before": "d7f46176b383dad3ac1b91cf632b35762d126b2a2a362c5e7806f3b97f2d5efa",
+      "after": "79968d0a2c04dd18e91fc009f8b21804a89f327215be5278a029bb8504cd926c",
+      "unchanged": false
+    },
+    "App/Models/DhikrImageRenderer.swift": {
+      "before": "fb9ce55c4db276b163d5786220a61aa21722f1fc0f07d056b7679872d20e32f4",
+      "after": "fb9ce55c4db276b163d5786220a61aa21722f1fc0f07d056b7679872d20e32f4",
+      "unchanged": true
+    },
+    "App/Models/UserState.swift": {
+      "before": "e6aa9f5f3ae2bfbca902fa4072fcf980813d090468b1a66ae211052330d3981e",
+      "after": "e6aa9f5f3ae2bfbca902fa4072fcf980813d090468b1a66ae211052330d3981e",
+      "unchanged": true
+    },
+    "App/Models/AppStore.swift": {
+      "before": "423bcdb42695887d1f02e8352b767efde56a27370ea351297449171a290561d4",
+      "after": "5fb19f54ea7f7e7009c76aa36aefc2463a743c4030ec132094bcd3c6c4f34009",
+      "unchanged": false
+    },
+    "App/Components/BaqyatTheme.swift": {
+      "before": "8eeacf4ef97f43cd728ee2533da642a9172d8ea1dcf9ad274b244c821dc08938",
+      "after": "8eeacf4ef97f43cd728ee2533da642a9172d8ea1dcf9ad274b244c821dc08938",
+      "unchanged": true
+    },
+    "App/Components/CountingHaptics.swift": {
+      "before": "c73706a0cc0ad88497949f0aa77b632bdc4fe30dae135af7ee6671e6f1da8735",
+      "after": "c73706a0cc0ad88497949f0aa77b632bdc4fe30dae135af7ee6671e6f1da8735",
+      "unchanged": true
+    },
+    "Config/Info.plist": {
+      "before": "2308f368a991eddde3be2f04d10cd3898e6274e557727a13cad48531d5e15851",
+      "after": "2308f368a991eddde3be2f04d10cd3898e6274e557727a13cad48531d5e15851",
+      "unchanged": true
+    },
+    "Design/Icon/Artwork-Preview.svg": {
+      "before": "28d6bd40510b1a1c5f9a67e2eba775cde02d453a842c78e3958b9b437308fcd2",
+      "after": "28d6bd40510b1a1c5f9a67e2eba775cde02d453a842c78e3958b9b437308fcd2",
+      "unchanged": true
+    },
+    "Design/Icon/README.md": {
+      "before": "f8458958cc0fdcb4889a1c3f1add5ed040009d2847385a245f20a2839ec2ca17",
+      "after": "f8458958cc0fdcb4889a1c3f1add5ed040009d2847385a245f20a2839ec2ca17",
+      "unchanged": true
+    },
+    "Design/Icon/Layers/01-Remembrance.svg": {
+      "before": "3dbd9410e33d28a01740db7dd6b39e689520940dcc827b3d84fcc9ac8a9f3dd3",
+      "after": "3dbd9410e33d28a01740db7dd6b39e689520940dcc827b3d84fcc9ac8a9f3dd3",
+      "unchanged": true
+    },
+    "Design/Icon/Layers/03-Continuity.svg": {
+      "before": "d244979a0f4d7cf239bf2066351f917ec803ed9e16be32712b47ba9b3d33bb1e",
+      "after": "d244979a0f4d7cf239bf2066351f917ec803ed9e16be32712b47ba9b3d33bb1e",
+      "unchanged": true
+    },
+    "Design/Icon/Layers/02-Growth.svg": {
+      "before": "e11d1f4f6cbb49175f99ddbee7512fc5b6210a159d4b5dbb98f311a60cf29939",
+      "after": "e11d1f4f6cbb49175f99ddbee7512fc5b6210a159d4b5dbb98f311a60cf29939",
+      "unchanged": true
+    },
+    "Tests/TranslationTests.swift": {
+      "before": "abca9559213b62b223a27b932b92de9f3d27fef355538bf79a5709c4670efd75",
+      "after": "abca9559213b62b223a27b932b92de9f3d27fef355538bf79a5709c4670efd75",
+      "unchanged": true
+    },
+    "Tests/LanguagePreferenceTests.swift": {
+      "before": "101b15ae877bc50ba5097ab61f93bad4282315e4e3ef822ec40cd26a8e7b3c67",
+      "after": "101b15ae877bc50ba5097ab61f93bad4282315e4e3ef822ec40cd26a8e7b3c67",
+      "unchanged": true
+    },
+    "Tests/AppStoreTests.swift": {
+      "before": "686d458615715c99801b59131fef48ec6ffa57a86b160dd565ac3b1925ce1dcf",
+      "after": "b99c8031ec351a4c2c6e738dcfa00d8727ca02671824ce678ef78dc5720b1928",
+      "unchanged": false
+    },
+    "Tests/TasbihPersistenceTests.swift": {
+      "before": "97bc2eed28fb519f12fa970ff1d6ae96b3d4f139963a440a77af933cccc3785a",
+      "after": "97bc2eed28fb519f12fa970ff1d6ae96b3d4f139963a440a77af933cccc3785a",
+      "unchanged": true
+    },
+    "Tests/ImageSharingTests.swift": {
+      "before": "11ca13201873a8821fa661a70ddfda6c0b9c83af59660449356f2457fc8de093",
+      "after": "11ca13201873a8821fa661a70ddfda6c0b9c83af59660449356f2457fc8de093",
+      "unchanged": true
+    },
+    "Tests/CounterFeedbackTests.swift": {
+      "before": "05f3c9f599dbfa1813dc5460ef83ed7722c13244850a59fedff601a7c85d2c14",
+      "after": "d7c2cd62d38f9a5b8c6554e2142056bc739341a64b6ad28c2c534f194a8e6a13",
+      "unchanged": false
+    },
+    "UITests/IPadCompatibilityUITests.swift": {
+      "before": "aae9e2469cf3394583ab0cd6cf3e388a19784205423568bc63de6b50980deee3",
+      "after": "aae9e2469cf3394583ab0cd6cf3e388a19784205423568bc63de6b50980deee3",
+      "unchanged": true
+    },
+    "UITests/SharingAndLanguageUITests.swift": {
+      "before": "d8dc1fe38806d12ed6d8cfb1e3555db2c4e0c04c8a2df3ad2df47e7d3aedf108",
+      "after": "1416bf4f2fc90675d389223936b44c14a5ccb81b0a2aa53be38e5a3b267004d6",
+      "unchanged": false
+    },
+    "UITests/TasbihPersistenceUITests.swift": {
+      "before": "c79cc11a4812d0c691793fd732ff3cc98c9c4ecbd69baa8da4f68161b189d60a",
+      "after": "c79cc11a4812d0c691793fd732ff3cc98c9c4ecbd69baa8da4f68161b189d60a",
+      "unchanged": true
+    },
+    "UITests/BaqyatUITests.swift": {
+      "before": "531fb7c79e25b17472c92ab55e5dbabd7cbff3460ac3d53f3c8d790f2d8452fa",
+      "after": "ca4cde88cdd2d69e131a481ebf2695c0bb3d0de324419750a70ce9b79ff90a5d",
+      "unchanged": false
+    },
+    "Baqyat.xcodeproj/project.pbxproj": {
+      "before": "01e03f78eb4c1ba6651dec8e3f9c2598124ac70ee7eb9d00a2fed9b19ede5208",
+      "after": "01e03f78eb4c1ba6651dec8e3f9c2598124ac70ee7eb9d00a2fed9b19ede5208",
+      "unchanged": true
+    },
+    "Baqyat.xcodeproj/xcshareddata/xcschemes/Baqyat.xcscheme": {
+      "before": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "after": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "unchanged": true
+    },
+    "Baqyat.xcodeproj/xcshareddata/xcschemes/AlBaqyat AlSalehat.xcscheme": {
+      "before": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "after": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "unchanged": true
+    },
+    "scripts/generate_project.py": {
+      "before": "0808d67d2e9c984c96d0c3200a649df2e5e0499bcd439636d22db024d690506d",
+      "after": "0808d67d2e9c984c96d0c3200a649df2e5e0499bcd439636d22db024d690506d",
+      "unchanged": true
+    }
+  },
+  "visualEvidence": [
+    {
+      "path": "analysis/reader-update/final-duo-light-ar-library.png",
+      "sha256": "40446f2c39cf5e9a1844353577cefba97bee0c65137f025a5da4d1ee000ebf50"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-ar-progress.png",
+      "sha256": "7351326a53bcc5f2c25ae3c0de7e8f2605f528d334f4208a4d332a035d7837b8"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-ar-settings.png",
+      "sha256": "5b8cdf6290e2e61bef678874c7d88150179fd7222926ab88f5b4b77d140f832f"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-ar-tasbih.png",
+      "sha256": "1ae3276f8776ded9ec1de437d196ad2ff0175f0392c1d561f5d213951f191833"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-en-library.png",
+      "sha256": "8d9781fc1de0edb89cafb2af0307ab25f881b67d66fa4e4039f89fb2187a7760"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-en-progress.png",
+      "sha256": "989afe16f9d2f891490d657f882800e236a5041870485312eca17038c05f3058"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-en-settings.png",
+      "sha256": "85a384d13c00d2b74f3ead08e4c77974665431fc2cfa8afc45e216ea11ffee5e"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-en-tasbih.png",
+      "sha256": "dd2166eafe89a89f7246558a35e33e2e1dc74d4f813e7c532a76c18c92b63e62"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-fr-library.png",
+      "sha256": "7296eb35a77e4a992a055b176150abac92b3991251e7b8c9d3710c874a683478"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-fr-progress.png",
+      "sha256": "f1aa178a7606d45e0d7c9bf331566f030998aa11a60d9bd81fbf4e748d5f6f1a"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-fr-settings.png",
+      "sha256": "93d54f0391e68a9142a1b979272e63c69af00ce9817e99f3faaa4ef104c3d1d9"
+    },
+    {
+      "path": "analysis/reader-update/final-duo-light-fr-tasbih.png",
+      "sha256": "ca5baad407224c1760f32c1ed4e8e20a729fa8c2faaf029590ee19d640326999"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-ar-library.png",
+      "sha256": "6f2336010dbacfb5bb060da497af31de2517db7b96420e7364deec3fb75be975"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-ar-progress.png",
+      "sha256": "bf189fa18db47327f4da3547ef36c230baada91199c986f024665bdafd917b3c"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-ar-settings.png",
+      "sha256": "a6a35ad36de2f78180e6faa03c992a9885675f1b98303c5499fb7090ebce6bc7"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-ar-tasbih.png",
+      "sha256": "94363899b7c8d314e9258a8288ca407cbe193cb864880085d85bea2c5a144ba6"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-en-library.png",
+      "sha256": "a6c90ac3748ead1d5e8833fb989a37630d30c9e00e34c48646f61d16179c42e0"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-en-progress.png",
+      "sha256": "9345612412a6b668d42e8de74c14cff9886cff2b05fa0e0a970f770dd24b473e"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-en-settings.png",
+      "sha256": "a03ca215e4b554a78a20498012a54b2b27a6a4dac6a25b542e72f85c1feeeced"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-en-tasbih.png",
+      "sha256": "5895915563d5527623d7fd15feff333953aff12d8267563d7f180523a604e636"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-fr-library.png",
+      "sha256": "3610101dfc3b12fe619d3a7dfd7bc41907cbd722f32af4e2a300836746112686"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-fr-progress.png",
+      "sha256": "2934e85536b6457d34e21fb35db8fc3e6df5c8a4bac0b88e01e6c9c4b81480e6"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-fr-settings.png",
+      "sha256": "109cb86b7bdf0bacd6bd2791d36f7fac42107a9f3b36ffc358ceb83f96c476cf"
+    },
+    {
+      "path": "analysis/reader-update/final-ipad-AX5-dark-fr-tasbih.png",
+      "sha256": "e141669f37504f2b87ca5eec0145ccfa4b295fe4aec3542c14bf63737e33c767"
+    }
+  ],
+  "limitations": [
+    "Simulator testing, no physical device memory-pressure eviction or physical haptic feel.",
+    "iOS 17 minimum supported by compiler deployment setting, not runtime-tested.",
+    "Reduce Motion branch disables animation; physical VoiceOver/Reduce Motion session not separately exercised.",
+    "Content review classifies all 62 detected within-category candidate pairs; similarity detection cannot prove every possible semantic paraphrase was found. Original narration authentication was not newly performed.",
+    "Existing gaps: no licensed audio files; 56 English and 55 French translations absent and explicitly fall back to Arabic.",
+    "No new distribution archive, version/build bump, TestFlight upload or App Review submission for this update."
+  ],
+  "restoredSimulatorPreferences": {
+    "iPadTextSize": "large"
+  }
+}

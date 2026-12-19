@@ -1,0 +1,699 @@
+{
+  "sourceHashUnchanged": true,
+  "sourceDatabaseSHA256": "f226dd1de2428b2bfd2e7cc82163235fe418f668424a9733dbdf3ef28e536b1d",
+  "exactLongStringsVerifiedInOriginalBytes": 10402,
+  "originalRows": {
+    "Category": 613,
+    "Zekr": 893,
+    "FootNote": 788,
+    "Ghareeb": 111,
+    "Hokm": 893
+  },
+  "exportedCategories": 608,
+  "exportedEntries": 887,
+  "rootCategories": 49,
+  "leafCategories": 552,
+  "parentCategories": 56,
+  "excludedCategoryIDs": [
+    436,
+    3061,
+    3064,
+    3065,
+    3104
+  ],
+  "excludedExclusiveEntryIDs": [
+    498,
+    2854,
+    2857,
+    2858
+  ],
+  "quarantinedEmptyEntryIDs": [
+    306,
+    2969
+  ],
+  "prunedEmptyCategoryIDs": [],
+  "emptySourceFootnoteLinks": [
+    {
+      "entryID": 269,
+      "footnoteID": 275
+    },
+    {
+      "entryID": 269,
+      "footnoteID": 276
+    },
+    {
+      "entryID": 2552,
+      "footnoteID": 2388
+    },
+    {
+      "entryID": 2795,
+      "footnoteID": 2615
+    },
+    {
+      "entryID": 2795,
+      "footnoteID": 2617
+    },
+    {
+      "entryID": 2824,
+      "footnoteID": 2651
+    },
+    {
+      "entryID": 2786,
+      "footnoteID": 2604
+    },
+    {
+      "entryID": 2835,
+      "footnoteID": 2662
+    },
+    {
+      "entryID": 2792,
+      "footnoteID": 2610
+    },
+    {
+      "entryID": 2716,
+      "footnoteID": 2533
+    }
+  ],
+  "entriesWithoutSourceText": [
+    "zekr-3020",
+    "zekr-504",
+    "zekr-1513",
+    "zekr-2848",
+    "zekr-2849",
+    "zekr-2850",
+    "zekr-2851",
+    "zekr-2859",
+    "zekr-2860",
+    "zekr-2861",
+    "zekr-2862",
+    "zekr-2863",
+    "zekr-2864",
+    "zekr-2865",
+    "zekr-2866",
+    "zekr-2867",
+    "zekr-2868",
+    "zekr-2869",
+    "zekr-2870",
+    "zekr-2871",
+    "zekr-2872",
+    "zekr-2873",
+    "zekr-2874",
+    "zekr-2875",
+    "zekr-2876",
+    "zekr-2877",
+    "zekr-2878",
+    "zekr-2879",
+    "zekr-2880",
+    "zekr-2881",
+    "zekr-2882",
+    "zekr-2883",
+    "zekr-2884",
+    "zekr-2885",
+    "zekr-2886",
+    "zekr-2887",
+    "zekr-2888",
+    "zekr-2889",
+    "zekr-2890",
+    "zekr-2891",
+    "zekr-2892",
+    "zekr-2893",
+    "zekr-2894",
+    "zekr-2895",
+    "zekr-2896",
+    "zekr-2897",
+    "zekr-2898",
+    "zekr-2899",
+    "zekr-2900",
+    "zekr-2901",
+    "zekr-2902",
+    "zekr-2903",
+    "zekr-2904",
+    "zekr-2905",
+    "zekr-2906",
+    "zekr-2907",
+    "zekr-3021",
+    "zekr-2997",
+    "zekr-406",
+    "zekr-505",
+    "zekr-2852",
+    "zekr-506",
+    "zekr-507",
+    "zekr-2597",
+    "zekr-2770",
+    "zekr-509",
+    "zekr-2676",
+    "zekr-409",
+    "zekr-508",
+    "zekr-2684",
+    "zekr-2936",
+    "zekr-2946",
+    "zekr-2680",
+    "zekr-2947",
+    "zekr-411",
+    "zekr-412",
+    "zekr-413",
+    "zekr-141",
+    "zekr-414",
+    "zekr-2518",
+    "zekr-2824",
+    "zekr-2786",
+    "zekr-415",
+    "zekr-2835",
+    "zekr-59",
+    "zekr-358",
+    "zekr-359",
+    "zekr-360",
+    "zekr-361",
+    "zekr-362",
+    "zekr-363",
+    "zekr-364",
+    "zekr-365",
+    "zekr-366",
+    "zekr-367",
+    "zekr-368",
+    "zekr-369",
+    "zekr-370",
+    "zekr-371",
+    "zekr-372",
+    "zekr-373",
+    "zekr-374",
+    "zekr-375",
+    "zekr-376",
+    "zekr-377",
+    "zekr-378",
+    "zekr-379",
+    "zekr-380",
+    "zekr-381",
+    "zekr-382",
+    "zekr-383",
+    "zekr-384",
+    "zekr-385",
+    "zekr-386",
+    "zekr-387",
+    "zekr-388",
+    "zekr-389",
+    "zekr-390",
+    "zekr-391",
+    "zekr-392",
+    "zekr-393",
+    "zekr-394",
+    "zekr-395",
+    "zekr-396",
+    "zekr-397",
+    "zekr-398",
+    "zekr-399",
+    "zekr-400",
+    "zekr-401",
+    "zekr-402",
+    "zekr-403",
+    "zekr-404",
+    "zekr-416",
+    "zekr-417",
+    "zekr-418",
+    "zekr-419",
+    "zekr-2543",
+    "zekr-2856",
+    "zekr-420",
+    "zekr-421",
+    "zekr-2548",
+    "zekr-423",
+    "zekr-424",
+    "zekr-2519",
+    "zekr-425",
+    "zekr-426",
+    "zekr-427",
+    "zekr-428",
+    "zekr-2792",
+    "zekr-432",
+    "zekr-433",
+    "zekr-434",
+    "zekr-435",
+    "zekr-436",
+    "zekr-437",
+    "zekr-438",
+    "zekr-439",
+    "zekr-441",
+    "zekr-442",
+    "zekr-444",
+    "zekr-445",
+    "zekr-446",
+    "zekr-2853",
+    "zekr-447",
+    "zekr-451",
+    "zekr-453",
+    "zekr-455",
+    "zekr-456",
+    "zekr-457",
+    "zekr-458",
+    "zekr-459",
+    "zekr-460",
+    "zekr-462",
+    "zekr-465",
+    "zekr-467",
+    "zekr-468",
+    "zekr-470",
+    "zekr-472",
+    "zekr-2665",
+    "zekr-475",
+    "zekr-476",
+    "zekr-477",
+    "zekr-478",
+    "zekr-481",
+    "zekr-482",
+    "zekr-2716",
+    "zekr-2749",
+    "zekr-2855"
+  ],
+  "duplicateTextGroups": [
+    [
+      "zekr-86",
+      "zekr-296"
+    ],
+    [
+      "zekr-3016",
+      "zekr-3017"
+    ],
+    [
+      "zekr-3000",
+      "zekr-3024"
+    ],
+    [
+      "zekr-87",
+      "zekr-2982"
+    ],
+    [
+      "zekr-489",
+      "zekr-490"
+    ],
+    [
+      "zekr-3019",
+      "zekr-97"
+    ],
+    [
+      "zekr-3001",
+      "zekr-3005"
+    ],
+    [
+      "zekr-3028",
+      "zekr-3027"
+    ],
+    [
+      "zekr-113",
+      "zekr-114"
+    ],
+    [
+      "zekr-2989",
+      "zekr-2990"
+    ],
+    [
+      "zekr-125",
+      "zekr-516",
+      "zekr-141"
+    ],
+    [
+      "zekr-243",
+      "zekr-293"
+    ],
+    [
+      "zekr-213",
+      "zekr-309",
+      "zekr-2998"
+    ],
+    [
+      "zekr-160",
+      "zekr-300",
+      "zekr-302"
+    ],
+    [
+      "zekr-298",
+      "zekr-299"
+    ],
+    [
+      "zekr-2532",
+      "zekr-2534",
+      "zekr-2527",
+      "zekr-2533",
+      "zekr-2521",
+      "zekr-2526"
+    ],
+    [
+      "zekr-2917",
+      "zekr-2923"
+    ],
+    [
+      "zekr-222",
+      "zekr-273"
+    ],
+    [
+      "zekr-231",
+      "zekr-287",
+      "zekr-288",
+      "zekr-289",
+      "zekr-290",
+      "zekr-291"
+    ],
+    [
+      "zekr-2994",
+      "zekr-2995"
+    ],
+    [
+      "zekr-2670",
+      "zekr-2673",
+      "zekr-2674"
+    ],
+    [
+      "zekr-2541",
+      "zekr-2547"
+    ],
+    [
+      "zekr-2544",
+      "zekr-2549",
+      "zekr-2551"
+    ],
+    [
+      "zekr-2662",
+      "zekr-2657"
+    ],
+    [
+      "zekr-48",
+      "zekr-49"
+    ],
+    [
+      "zekr-50",
+      "zekr-51"
+    ],
+    [
+      "zekr-2651",
+      "zekr-2648",
+      "zekr-2644"
+    ],
+    [
+      "zekr-2539",
+      "zekr-2540"
+    ],
+    [
+      "zekr-2581",
+      "zekr-2583",
+      "zekr-2584"
+    ],
+    [
+      "zekr-2817",
+      "zekr-2745"
+    ],
+    [
+      "zekr-2960",
+      "zekr-70"
+    ],
+    [
+      "zekr-2961",
+      "zekr-71"
+    ],
+    [
+      "zekr-2962",
+      "zekr-75"
+    ],
+    [
+      "zekr-2820",
+      "zekr-2828"
+    ],
+    [
+      "zekr-2729",
+      "zekr-2774"
+    ],
+    [
+      "zekr-2619",
+      "zekr-2621"
+    ],
+    [
+      "zekr-2688",
+      "zekr-2690",
+      "zekr-2691"
+    ],
+    [
+      "zekr-2692",
+      "zekr-2693"
+    ]
+  ],
+  "targetCounts": {
+    "1": 824,
+    "3": 31,
+    "4": 2,
+    "7": 6,
+    "100": 10,
+    "10": 6,
+    "34": 1,
+    "33": 5,
+    "70": 1,
+    "2": 1
+  },
+  "repetitionCountCorrections": [
+    {
+      "entryID": "zekr-3024",
+      "sourceID": 3024,
+      "categoryID": "category-141",
+      "originalRepeatNumber": 1,
+      "targetCount": 7,
+      "reason": "Evening metadata corrected to the seven repetitions explicitly stated in the same original narration; morning record 3000 already uses seven."
+    }
+  ],
+  "fullTextFallbackEntryIDs": [
+    "zekr-99",
+    "zekr-102",
+    "zekr-107",
+    "zekr-206",
+    "zekr-208",
+    "zekr-266",
+    "zekr-209",
+    "zekr-157",
+    "zekr-158",
+    "zekr-210",
+    "zekr-2999",
+    "zekr-3007",
+    "zekr-3008",
+    "zekr-254",
+    "zekr-236",
+    "zekr-2700",
+    "zekr-2755",
+    "zekr-2743"
+  ],
+  "entryTranslationCounts": {
+    "en": 831,
+    "fr": 832
+  },
+  "categoryTranslationCounts": {
+    "en": 608,
+    "fr": 608
+  },
+  "missingEntryTranslationIDs": {
+    "en": [
+      "zekr-3013",
+      "zekr-3015",
+      "zekr-2977",
+      "zekr-2980",
+      "zekr-2986",
+      "zekr-3016",
+      "zekr-3000",
+      "zekr-2976",
+      "zekr-2984",
+      "zekr-2973",
+      "zekr-3018",
+      "zekr-2988",
+      "zekr-3019",
+      "zekr-3020",
+      "zekr-3001",
+      "zekr-3028",
+      "zekr-3030",
+      "zekr-3032",
+      "zekr-2972",
+      "zekr-2979",
+      "zekr-2989",
+      "zekr-2996",
+      "zekr-2993",
+      "zekr-3014",
+      "zekr-3023",
+      "zekr-2978",
+      "zekr-2981",
+      "zekr-2987",
+      "zekr-3017",
+      "zekr-3024",
+      "zekr-2982",
+      "zekr-2975",
+      "zekr-2985",
+      "zekr-3025",
+      "zekr-2983",
+      "zekr-3026",
+      "zekr-3027",
+      "zekr-3021",
+      "zekr-2974",
+      "zekr-2990",
+      "zekr-2991",
+      "zekr-3009",
+      "zekr-3012",
+      "zekr-2997",
+      "zekr-3010",
+      "zekr-3011",
+      "zekr-2999",
+      "zekr-2992",
+      "zekr-2998",
+      "zekr-2769",
+      "zekr-2994",
+      "zekr-3007",
+      "zekr-3008",
+      "zekr-3005",
+      "zekr-2995",
+      "zekr-3006"
+    ],
+    "fr": [
+      "zekr-3013",
+      "zekr-3015",
+      "zekr-2977",
+      "zekr-2980",
+      "zekr-2986",
+      "zekr-3016",
+      "zekr-3000",
+      "zekr-2976",
+      "zekr-2984",
+      "zekr-2973",
+      "zekr-3018",
+      "zekr-2988",
+      "zekr-3019",
+      "zekr-3020",
+      "zekr-3001",
+      "zekr-3028",
+      "zekr-3030",
+      "zekr-3032",
+      "zekr-2972",
+      "zekr-2979",
+      "zekr-2989",
+      "zekr-2996",
+      "zekr-2993",
+      "zekr-3014",
+      "zekr-3023",
+      "zekr-2978",
+      "zekr-2981",
+      "zekr-2987",
+      "zekr-3017",
+      "zekr-3024",
+      "zekr-2982",
+      "zekr-2975",
+      "zekr-2985",
+      "zekr-3025",
+      "zekr-2983",
+      "zekr-3026",
+      "zekr-3027",
+      "zekr-3021",
+      "zekr-2974",
+      "zekr-2990",
+      "zekr-2991",
+      "zekr-3009",
+      "zekr-3012",
+      "zekr-2997",
+      "zekr-3010",
+      "zekr-3011",
+      "zekr-2999",
+      "zekr-2992",
+      "zekr-2998",
+      "zekr-2994",
+      "zekr-3007",
+      "zekr-3008",
+      "zekr-3005",
+      "zekr-2995",
+      "zekr-3006"
+    ]
+  },
+  "translationMarkupRepairs": [
+    {
+      "rowID": 484,
+      "language": "fr",
+      "field": "text",
+      "originalSpan": "</7>><F87>",
+      "displaySpan": "</7><F87>",
+      "reason": "Extra tag delimiter between closing style and footnote",
+      "occurrences": 1
+    },
+    {
+      "rowID": 485,
+      "language": "fr",
+      "field": "text",
+      "originalSpan": "</7>><F87>",
+      "displaySpan": "</7><F87>",
+      "reason": "Extra tag delimiter between closing style and footnote",
+      "occurrences": 1
+    },
+    {
+      "rowID": 502,
+      "language": "en",
+      "field": "text",
+      "originalSpan": "</1>F347>",
+      "displaySpan": "</1><F347>",
+      "reason": "Missing opening bracket on footnote; ID matches Arabic reference",
+      "occurrences": 1
+    },
+    {
+      "rowID": 501,
+      "language": "en",
+      "field": "text",
+      "originalSpan": "</1>F346>",
+      "displaySpan": "</1><F346>",
+      "reason": "Missing opening bracket on footnote; ID matches Arabic reference",
+      "occurrences": 1
+    },
+    {
+      "rowID": 2513,
+      "language": "en",
+      "field": "text",
+      "originalSpan": "<<1>4>",
+      "displaySpan": "<1><4>",
+      "reason": "Duplicated opening bracket and missing name-style opening bracket",
+      "occurrences": 1
+    },
+    {
+      "rowID": 143,
+      "language": "fr",
+      "field": "text",
+      "originalSpan": "4>Anas</4>",
+      "displaySpan": "<4>Anas</4>",
+      "reason": "Missing opening bracket for an otherwise paired name-style tag",
+      "occurrences": 1
+    },
+    {
+      "rowID": 2811,
+      "language": "en",
+      "field": "text",
+      "originalSpan": "</1>><F2637>",
+      "displaySpan": "</1><F2637>",
+      "reason": "Extra tag delimiter between closing style and footnote",
+      "occurrences": 1
+    },
+    {
+      "rowID": 2678,
+      "language": "en",
+      "field": "text",
+      "originalSpan": "</1><F2501",
+      "displaySpan": "</1><F2501>",
+      "reason": "Missing closing bracket on final footnote; ID matches Arabic reference",
+      "occurrences": 1
+    },
+    {
+      "rowID": 2777,
+      "language": "fr",
+      "field": "text",
+      "originalSpan": "</1>><F2598>",
+      "displaySpan": "</1><F2598>",
+      "reason": "Extra tag delimiter between closing style and footnote",
+      "occurrences": 1
+    },
+    {
+      "rowID": 2810,
+      "language": "fr",
+      "field": "text",
+      "originalSpan": "</1>><F2638>",
+      "displaySpan": "</1><F2638>",
+      "reason": "Extra tag delimiter between closing style and footnote",
+      "occurrences": 1
+    }
+  ],
+  "translationMarkupResiduesRemaining": 0,
+  "catalogSHA256": "f601bc49596590d9d5ff02211d061aba04658fca5e9d9688cbc2b523f3a21278",
+  "media": "No fonts/audio/images or external media URLs included"
+}

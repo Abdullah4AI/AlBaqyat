@@ -1,0 +1,567 @@
+{
+  "timestampUTC": "2026-10-30T04:08:18.978503+00:00",
+  "environment": {
+    "xcode": "27.1 (27A9275)",
+    "sdk": "iOS 27.1",
+    "deploymentTarget": "iOS 17.0",
+    "devices": {
+      "Duo": "8B4CE29C-6ADD-4D1F-A0F9-4D5A01853BA4 / iOS 27.1",
+      "iPad": "8CF63307-6B71-4C36-92A4-CFB1A190677E / iOS 27.0",
+      "newDedicatedIPhone": "33E91753-AEBC-47EF-9697-23DCEF807574 / iPhone 18 Pro / iOS 27.0"
+    }
+  },
+  "confirmedCauses": {
+    "duplicateCaption": "Renderer added Arabic caption to both language header and body; selected Arabic was already present. Removed both labels and vacated space.",
+    "missingNativeSave": "Previous native sheet received only PNG file URLs and lacked PhotosAdd usage-description key. New consistent UIImage activity source and localized add-only key verified at runtime; no claim a single isolated cause was established."
+  },
+  "runs": [
+    {
+      "key": "unit",
+      "bundle": "ImageShareFixUnit",
+      "scope": "Clean app/test build, all 59 unit tests before lifetime test was added",
+      "passed": 59,
+      "logPath": "build/image-share-fix-unit.log",
+      "logSHA256": "d006d42558cba9fd869a36afb7f630cdd35b516e03806c709e715fa0da78480a",
+      "resultBundle": "build/ImageShareFixUnit.xcresult",
+      "warnings": [
+        "2026-10-30 06:45:13.080 appintentsmetadataprocessor[32737:825112] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 06:45:13.280 appintentsmetadataprocessor[32744:825144] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 06:45:13.441 appintentsmetadataprocessor[32753:825186] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ],
+      "failed": 0
+    },
+    {
+      "key": "finalduo",
+      "bundle": "ImageShareFixFinalDuo",
+      "scope": "60 unit tests plus native Save Image/repeat sharing/change entry UI on Duo outer",
+      "passed": 61,
+      "logPath": "build/image-share-fix-finalduo.log",
+      "logSHA256": "fb8fb51cde0db18f1d141f08a77e3a9fcdea353414c4945bbdf960b0155d3484",
+      "resultBundle": "build/ImageShareFixFinalDuo.xcresult",
+      "warnings": [
+        "2026-10-30 06:57:01.449 appintentsmetadataprocessor[38469:894206] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 06:57:01.624 appintentsmetadataprocessor[38477:894296] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ],
+      "failed": 0
+    },
+    {
+      "key": "finalipad",
+      "bundle": "ImageShareFixFinalIPad",
+      "scope": "Native Save Image/repeat sharing/change entry on iPad",
+      "passed": 1,
+      "logPath": "build/image-share-fix-finalipad.log",
+      "logSHA256": "618d87b0553dae470a67b34b4de23454c37590aa1942973583bff61d9d67e8d6",
+      "resultBundle": "build/ImageShareFixFinalIPad.xcresult",
+      "warnings": [
+        "2026-10-30 06:57:06.144 appintentsmetadataprocessor[38579:895305] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 06:57:07.655 appintentsmetadataprocessor[38623:895807] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 06:57:08.107 appintentsmetadataprocessor[38634:896084] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ],
+      "failed": 0
+    },
+    {
+      "key": "finaldenied",
+      "bundle": "ImageShareFixFinalDenied",
+      "scope": "60 unit tests and denial/usable preview/reopen UI on fresh iPhone PhotosAdd permission",
+      "passed": 61,
+      "logPath": "build/image-share-fix-finaldenied.log",
+      "logSHA256": "4e1520cff190b679839c075aadeac43a5c7d42a73e4d4079f4146226da7351fc",
+      "resultBundle": "build/ImageShareFixFinalDenied.xcresult",
+      "warnings": [
+        "2026-10-30 06:59:52.300 appintentsmetadataprocessor[38996:909063] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 06:59:52.913 appintentsmetadataprocessor[39018:909209] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 06:59:53.082 appintentsmetadataprocessor[39027:909265] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ],
+      "failed": 0
+    },
+    {
+      "key": "finaliphone",
+      "bundle": "ImageShareFixFinalIPhone",
+      "scope": "Final native Save Image/repeat sharing/change entry iPhone UI with fresh add-only prompt",
+      "passed": 1,
+      "logPath": "build/image-share-fix-finaliphone.log",
+      "logSHA256": "6d10991627f5e581184ff8f84304d961f8ebc40560fba31448f376b3c22b788b",
+      "resultBundle": "build/ImageShareFixFinalIPhone.xcresult",
+      "warnings": [],
+      "failed": 0
+    },
+    {
+      "key": "multipage",
+      "bundle": "ImageShareFixMultiPage",
+      "scope": "Long complete Arabic preview, all four pages, Save 4 Images action and cancellation on Duo",
+      "passed": 1,
+      "logPath": "build/image-share-fix-multipage.log",
+      "logSHA256": "f8cdfc31aeb8ca75c60ed7e3dbfe5dd55c0fdaea0f405314d9e042c58ec13a7e",
+      "resultBundle": "build/ImageShareFixMultiPage.xcresult",
+      "warnings": [
+        "2026-10-30 07:04:01.125 appintentsmetadataprocessor[40451:932911] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 07:04:01.896 appintentsmetadataprocessor[40463:933016] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-10-30 07:04:02.048 appintentsmetadataprocessor[40469:933049] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ],
+      "failed": 0
+    }
+  ],
+  "manualInnerDuoCheck": {
+    "displayPixels": [
+      2853,
+      2007
+    ],
+    "entryID": "zekr-3013",
+    "nativeSaveImageVisible": true,
+    "previewContainsCompleteSelectedArabicAndCitation": true,
+    "closedWithoutSaving": true,
+    "foldStateRestored": "closed"
+  },
+  "photoSaveVerification": {
+    "device": "33E91753-AEBC-47EF-9697-23DCEF807574",
+    "initialSeedAssetCount": 6,
+    "afterFirstAllowedSave": 7,
+    "afterDeniedSave": 7,
+    "afterFinalAllowedSave": 8,
+    "finalAuthorizationRows": [
+      [
+        "kTCCServicePhotosAdd",
+        "ai.abdullah4.baqyat.redevelopment",
+        2
+      ]
+    ],
+    "savedAssetDimensions": [
+      [
+        "IMG_0007.PNG",
+        1080,
+        1350
+      ],
+      [
+        "IMG_0008.PNG",
+        1080,
+        1350
+      ]
+    ]
+  },
+  "pixelVerification": {
+    "schemaVersion": 1,
+    "verifiedAtUTC": "2026-10-30T04:05:00.661634+00:00",
+    "purpose": "Read-only comparison of actual native Photos saved PNG against exported Arabic share card.",
+    "inputs": [
+      {
+        "path": "analysis/image-share-fix/AlBaqyat-Native-Photos-Saved.PNG",
+        "absolutePath": "/Users/abdullahalrashoudi/Documents/Codex/2026-10-29/task/analysis/image-share-fix/AlBaqyat-Native-Photos-Saved.PNG",
+        "byteCount": 52719,
+        "fileSHA256": "7508ac631c03657b4abcf77eff702929d7abaf642abb33d6351019577bec7d0c",
+        "width": 1080,
+        "height": 1350,
+        "bitDepth": 8,
+        "pngColorType": 2,
+        "interlaced": false,
+        "decodedRGBByteCount": 4374000,
+        "decodedRGBSHA256": "94a4b8561d7b368f782552c345a33b66e48f8f5b2f1d812f26d0d51d7cdd9e1b",
+        "regions": {
+          "brand": {
+            "sampleBoundsXYXYExclusive": [
+              76,
+              42,
+              1004,
+              86
+            ],
+            "darkPixelThreshold": "max(red, green, blue) < 200 on 8-bit RGB",
+            "darkPixelCount": 2712,
+            "darkPixelBoundsXYXYExclusive": [
+              745,
+              46,
+              1001,
+              80
+            ],
+            "decodedRegionRGBSHA256": "2ba38cc38000beba6b37fe1d72310282fdfd249613137a607882c58b08effa1b"
+          },
+          "arabicAttributionFooter": {
+            "sampleBoundsXYXYExclusive": [
+              76,
+              1293,
+              696,
+              1328
+            ],
+            "darkPixelThreshold": "max(red, green, blue) < 200 on 8-bit RGB",
+            "darkPixelCount": 1682,
+            "darkPixelBoundsXYXYExclusive": [
+              77,
+              1295,
+              353,
+              1323
+            ],
+            "decodedRegionRGBSHA256": "37ca13a46330176141d878e24302ccc2db7e569e222e8a76e9979a16d3ebeb1e"
+          },
+          "pageNumber": {
+            "sampleBoundsXYXYExclusive": [
+              704,
+              1293,
+              1004,
+              1328
+            ],
+            "darkPixelThreshold": "max(red, green, blue) < 200 on 8-bit RGB",
+            "darkPixelCount": 209,
+            "darkPixelBoundsXYXYExclusive": [
+              957,
+              1299,
+              999,
+              1322
+            ],
+            "decodedRegionRGBSHA256": "268112104328591a8b6d3af72c0852a3d5fbbacb38798b289f1f4bde8436836c"
+          }
+        }
+      },
+      {
+        "path": "analysis/image-share-fix/AlBaqyat-Share-Fixed-Arabic.png",
+        "absolutePath": "/Users/abdullahalrashoudi/Documents/Codex/2026-10-29/task/analysis/image-share-fix/AlBaqyat-Share-Fixed-Arabic.png",
+        "byteCount": 59420,
+        "fileSHA256": "d934548d5ed6cdfbb28754a82186cdb5b7381888586df41bf58d08deacc11e01",
+        "width": 1080,
+        "height": 1350,
+        "bitDepth": 8,
+        "pngColorType": 2,
+        "interlaced": false,
+        "decodedRGBByteCount": 4374000,
+        "decodedRGBSHA256": "94a4b8561d7b368f782552c345a33b66e48f8f5b2f1d812f26d0d51d7cdd9e1b",
+        "regions": {
+          "brand": {
+            "sampleBoundsXYXYExclusive": [
+              76,
+              42,
+              1004,
+              86
+            ],
+            "darkPixelThreshold": "max(red, green, blue) < 200 on 8-bit RGB",
+            "darkPixelCount": 2712,
+            "darkPixelBoundsXYXYExclusive": [
+              745,
+              46,
+              1001,
+              80
+            ],
+            "decodedRegionRGBSHA256": "2ba38cc38000beba6b37fe1d72310282fdfd249613137a607882c58b08effa1b"
+          },
+          "arabicAttributionFooter": {
+            "sampleBoundsXYXYExclusive": [
+              76,
+              1293,
+              696,
+              1328
+            ],
+            "darkPixelThreshold": "max(red, green, blue) < 200 on 8-bit RGB",
+            "darkPixelCount": 1682,
+            "darkPixelBoundsXYXYExclusive": [
+              77,
+              1295,
+              353,
+              1323
+            ],
+            "decodedRegionRGBSHA256": "37ca13a46330176141d878e24302ccc2db7e569e222e8a76e9979a16d3ebeb1e"
+          },
+          "pageNumber": {
+            "sampleBoundsXYXYExclusive": [
+              704,
+              1293,
+              1004,
+              1328
+            ],
+            "darkPixelThreshold": "max(red, green, blue) < 200 on 8-bit RGB",
+            "darkPixelCount": 209,
+            "darkPixelBoundsXYXYExclusive": [
+              957,
+              1299,
+              999,
+              1322
+            ],
+            "decodedRegionRGBSHA256": "268112104328591a8b6d3af72c0852a3d5fbbacb38798b289f1f4bde8436836c"
+          }
+        }
+      }
+    ],
+    "comparison": {
+      "pixelCount": 1458000,
+      "differentRGBPixelCount": 0,
+      "differentRGBByteCount": 0,
+      "decodedPixelsIdentical": true,
+      "decodedRGBSHA256": "94a4b8561d7b368f782552c345a33b66e48f8f5b2f1d812f26d0d51d7cdd9e1b",
+      "brandRegionsIdentical": true,
+      "arabicAttributionFooterRegionsIdentical": true,
+      "pngContainersIdentical": false
+    },
+    "method": {
+      "runtime": "Python standard library only: pathlib, struct, hashlib, zlib, json, datetime",
+      "inputValidation": "PNG signature and each chunk CRC verified; IHDR is 8-bit RGB, non-interlaced, standard compression/filter.",
+      "decode": "Concatenate IDAT, zlib-decompress, reconstruct each scanline by PNG filters 0 (None), 1 (Sub), 2 (Up), 3 (Average), 4 (Paeth), modulo256. Hash row-major R,G,B bytes without color-profile transformation.",
+      "compare": "Compare every decoded RGB triplet at matching coordinates, and independently hash header/footer rectangular RGB byte ranges. Bounds are zero-based x0,y0 inclusive; x1,y1 exclusive.",
+      "scope": "Full1080x1350 decoded rasters, not screenshots or thumbnails. No image rescaling, recompression or mutation."
+    },
+    "conclusion": {
+      "confirmed": "Both files have identical decoded RGB pixels and nonempty identical Arabic brand and attribution-footer regions. Sequential visual inspection confirms both Arabic labels are present.",
+      "notConfirmed": "No missing-label renderer defect or save-path clipping was demonstrated. The earlier apparent omission was a tool display artifact.",
+      "fileHashExplanation": "PNG files have different container bytes, while decoded image pixels match exactly; no pixel loss is present."
+    },
+    "changes": {
+      "appOrTestFilesChanged": false,
+      "inputFilesChanged": false,
+      "onlyWrittenFile": "analysis/image-share-fix/pixel-verification.json"
+    }
+  },
+  "sourceHashes": {
+    "App/BaqyatApp.swift": {
+      "beforeSHA256": "f7a609ae6f8e35fb8ea0ea9d20b84af5ff454164cd6a07b9b4f0d04d14d8f08b",
+      "afterSHA256": "f7a609ae6f8e35fb8ea0ea9d20b84af5ff454164cd6a07b9b4f0d04d14d8f08b",
+      "unchanged": true
+    },
+    "App/AppRootView.swift": {
+      "beforeSHA256": "959fb64e2cd3868f166f824c0b731a6538a1fb1faab9da8ba7eef147273bcfc5",
+      "afterSHA256": "959fb64e2cd3868f166f824c0b731a6538a1fb1faab9da8ba7eef147273bcfc5",
+      "unchanged": true
+    },
+    "App/Resources/catalog.json": {
+      "beforeSHA256": "dd0eced5005ae38cffe6e4d5f4db2461592e7686b54ce9fe8bdc565426b6af21",
+      "afterSHA256": "dd0eced5005ae38cffe6e4d5f4db2461592e7686b54ce9fe8bdc565426b6af21",
+      "unchanged": true
+    },
+    "App/Resources/ar.lproj/InfoPlist.strings": {
+      "beforeSHA256": "1ac8336cea95851b8fbce2c77e25eb7a0d7deec9df057874af05dfb8e5992c93",
+      "afterSHA256": "64aa1a043d1c9c24496a30c7ea9471a8df2852eeed319a8eb4cbc6c104ccce8c",
+      "unchanged": false
+    },
+    "App/Resources/en.lproj/InfoPlist.strings": {
+      "beforeSHA256": "c9723695e25cd1346fc2377758141ec5c4fa2981f6b44bdfeb6ac946405a54fd",
+      "afterSHA256": "c35ac9f90c4bb92c95fcdd066e4f2dc602b591ca7e2fd3d72aa176fd61ee5937",
+      "unchanged": false
+    },
+    "App/Resources/Assets.xcassets/Contents.json": {
+      "beforeSHA256": "6010961788ed0e253df9560955af0ae8f39541e3fc31edaabb398d7e80dd953f",
+      "afterSHA256": "6010961788ed0e253df9560955af0ae8f39541e3fc31edaabb398d7e80dd953f",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/icon.json": {
+      "beforeSHA256": "9f85f50e1949563ad75f7a25bbedea6a89d494b67c7b23a8f8104843143e98e3",
+      "afterSHA256": "9f85f50e1949563ad75f7a25bbedea6a89d494b67c7b23a8f8104843143e98e3",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/Assets/01-Remembrance.svg": {
+      "beforeSHA256": "3dbd9410e33d28a01740db7dd6b39e689520940dcc827b3d84fcc9ac8a9f3dd3",
+      "afterSHA256": "3dbd9410e33d28a01740db7dd6b39e689520940dcc827b3d84fcc9ac8a9f3dd3",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/Assets/03-Continuity.svg": {
+      "beforeSHA256": "d244979a0f4d7cf239bf2066351f917ec803ed9e16be32712b47ba9b3d33bb1e",
+      "afterSHA256": "d244979a0f4d7cf239bf2066351f917ec803ed9e16be32712b47ba9b3d33bb1e",
+      "unchanged": true
+    },
+    "App/Resources/AppIcon.icon/Assets/02-Growth.svg": {
+      "beforeSHA256": "e11d1f4f6cbb49175f99ddbee7512fc5b6210a159d4b5dbb98f311a60cf29939",
+      "afterSHA256": "e11d1f4f6cbb49175f99ddbee7512fc5b6210a159d4b5dbb98f311a60cf29939",
+      "unchanged": true
+    },
+    "App/Resources/fr.lproj/InfoPlist.strings": {
+      "beforeSHA256": "c9723695e25cd1346fc2377758141ec5c4fa2981f6b44bdfeb6ac946405a54fd",
+      "afterSHA256": "cbef30c3a8d77c18ebb4358435bc0cd7407e0f7fb50ce689f9ebe63fed18a790",
+      "unchanged": false
+    },
+    "App/Features/SettingsView.swift": {
+      "beforeSHA256": "727e222f635e74216e28a12c0c4d484798589f01954bab52f8fbb0568bf27ba6",
+      "afterSHA256": "727e222f635e74216e28a12c0c4d484798589f01954bab52f8fbb0568bf27ba6",
+      "unchanged": true
+    },
+    "App/Features/ReaderView.swift": {
+      "beforeSHA256": "20eadebc374b4fe2fea5f85e751e44fb9f5347c80f3871579a0c0141200134f2",
+      "afterSHA256": "20eadebc374b4fe2fea5f85e751e44fb9f5347c80f3871579a0c0141200134f2",
+      "unchanged": true
+    },
+    "App/Features/TasbihView.swift": {
+      "beforeSHA256": "de7b87a2f114b2b45aa67202ecef1c6d0b2b487537a3736bad1fd503699e486e",
+      "afterSHA256": "de7b87a2f114b2b45aa67202ecef1c6d0b2b487537a3736bad1fd503699e486e",
+      "unchanged": true
+    },
+    "App/Features/ProgressViewScreen.swift": {
+      "beforeSHA256": "80e41c0d1b6e1fa514c94777f94ea33bc1ff477da59f6a7d59fd9ca6de8fb2a8",
+      "afterSHA256": "80e41c0d1b6e1fa514c94777f94ea33bc1ff477da59f6a7d59fd9ca6de8fb2a8",
+      "unchanged": true
+    },
+    "App/Features/ImageShareView.swift": {
+      "beforeSHA256": "3bfbf1ba4a2e58b3cb43d26a0881050e67ad483feea6e5596b900fa2c509ff7e",
+      "afterSHA256": "52507ca71e5912404875120fbc19914693e1f0d431a0369e7ac81dda10d80079",
+      "unchanged": false
+    },
+    "App/Features/LibraryView.swift": {
+      "beforeSHA256": "628353ccca4df90f35db25a1096ae2c0df0227f579d4b34988706fbfe16a8960",
+      "afterSHA256": "628353ccca4df90f35db25a1096ae2c0df0227f579d4b34988706fbfe16a8960",
+      "unchanged": true
+    },
+    "App/Models/AppLanguage.swift": {
+      "beforeSHA256": "a3e4d85c3afad35fec3b11f184b6614e7a07b6b87bf014bee6f3c720cee94f06",
+      "afterSHA256": "a3e4d85c3afad35fec3b11f184b6614e7a07b6b87bf014bee6f3c720cee94f06",
+      "unchanged": true
+    },
+    "App/Models/Catalog.swift": {
+      "beforeSHA256": "79968d0a2c04dd18e91fc009f8b21804a89f327215be5278a029bb8504cd926c",
+      "afterSHA256": "79968d0a2c04dd18e91fc009f8b21804a89f327215be5278a029bb8504cd926c",
+      "unchanged": true
+    },
+    "App/Models/DhikrImageRenderer.swift": {
+      "beforeSHA256": "fb9ce55c4db276b163d5786220a61aa21722f1fc0f07d056b7679872d20e32f4",
+      "afterSHA256": "c03001af5bdce308e41c060fa2617a71106c2e2c083664a7138a1aed2ed967b9",
+      "unchanged": false
+    },
+    "App/Models/UserState.swift": {
+      "beforeSHA256": "e6aa9f5f3ae2bfbca902fa4072fcf980813d090468b1a66ae211052330d3981e",
+      "afterSHA256": "e6aa9f5f3ae2bfbca902fa4072fcf980813d090468b1a66ae211052330d3981e",
+      "unchanged": true
+    },
+    "App/Models/AppStore.swift": {
+      "beforeSHA256": "5fb19f54ea7f7e7009c76aa36aefc2463a743c4030ec132094bcd3c6c4f34009",
+      "afterSHA256": "5fb19f54ea7f7e7009c76aa36aefc2463a743c4030ec132094bcd3c6c4f34009",
+      "unchanged": true
+    },
+    "App/Components/BaqyatTheme.swift": {
+      "beforeSHA256": "8eeacf4ef97f43cd728ee2533da642a9172d8ea1dcf9ad274b244c821dc08938",
+      "afterSHA256": "8eeacf4ef97f43cd728ee2533da642a9172d8ea1dcf9ad274b244c821dc08938",
+      "unchanged": true
+    },
+    "App/Components/CountingHaptics.swift": {
+      "beforeSHA256": "c73706a0cc0ad88497949f0aa77b632bdc4fe30dae135af7ee6671e6f1da8735",
+      "afterSHA256": "c73706a0cc0ad88497949f0aa77b632bdc4fe30dae135af7ee6671e6f1da8735",
+      "unchanged": true
+    },
+    "Config/Info.plist": {
+      "beforeSHA256": "2308f368a991eddde3be2f04d10cd3898e6274e557727a13cad48531d5e15851",
+      "afterSHA256": "af6d46d035041e8881100347f978252e648dab4c59e3c1f2bd6e96232fe723ad",
+      "unchanged": false
+    },
+    "Tests/TranslationTests.swift": {
+      "beforeSHA256": "abca9559213b62b223a27b932b92de9f3d27fef355538bf79a5709c4670efd75",
+      "afterSHA256": "abca9559213b62b223a27b932b92de9f3d27fef355538bf79a5709c4670efd75",
+      "unchanged": true
+    },
+    "Tests/LanguagePreferenceTests.swift": {
+      "beforeSHA256": "101b15ae877bc50ba5097ab61f93bad4282315e4e3ef822ec40cd26a8e7b3c67",
+      "afterSHA256": "101b15ae877bc50ba5097ab61f93bad4282315e4e3ef822ec40cd26a8e7b3c67",
+      "unchanged": true
+    },
+    "Tests/AppStoreTests.swift": {
+      "beforeSHA256": "b99c8031ec351a4c2c6e738dcfa00d8727ca02671824ce678ef78dc5720b1928",
+      "afterSHA256": "b99c8031ec351a4c2c6e738dcfa00d8727ca02671824ce678ef78dc5720b1928",
+      "unchanged": true
+    },
+    "Tests/TasbihPersistenceTests.swift": {
+      "beforeSHA256": "97bc2eed28fb519f12fa970ff1d6ae96b3d4f139963a440a77af933cccc3785a",
+      "afterSHA256": "97bc2eed28fb519f12fa970ff1d6ae96b3d4f139963a440a77af933cccc3785a",
+      "unchanged": true
+    },
+    "Tests/ImageSharingTests.swift": {
+      "beforeSHA256": "11ca13201873a8821fa661a70ddfda6c0b9c83af59660449356f2457fc8de093",
+      "afterSHA256": "484d8fdb277381aed6d8fb2795e0731517d3290c1416b29b2e28591bae9e21b4",
+      "unchanged": false
+    },
+    "Tests/CounterFeedbackTests.swift": {
+      "beforeSHA256": "d7c2cd62d38f9a5b8c6554e2142056bc739341a64b6ad28c2c534f194a8e6a13",
+      "afterSHA256": "d7c2cd62d38f9a5b8c6554e2142056bc739341a64b6ad28c2c534f194a8e6a13",
+      "unchanged": true
+    },
+    "UITests/IPadCompatibilityUITests.swift": {
+      "beforeSHA256": "aae9e2469cf3394583ab0cd6cf3e388a19784205423568bc63de6b50980deee3",
+      "afterSHA256": "aae9e2469cf3394583ab0cd6cf3e388a19784205423568bc63de6b50980deee3",
+      "unchanged": true
+    },
+    "UITests/SharingAndLanguageUITests.swift": {
+      "beforeSHA256": "1416bf4f2fc90675d389223936b44c14a5ccb81b0a2aa53be38e5a3b267004d6",
+      "afterSHA256": "2062e61d069b4942b931b8e9a5a759ec3acb8ae6dd607adf8f51c8016f34823a",
+      "unchanged": false
+    },
+    "UITests/TasbihPersistenceUITests.swift": {
+      "beforeSHA256": "c79cc11a4812d0c691793fd732ff3cc98c9c4ecbd69baa8da4f68161b189d60a",
+      "afterSHA256": "c79cc11a4812d0c691793fd732ff3cc98c9c4ecbd69baa8da4f68161b189d60a",
+      "unchanged": true
+    },
+    "UITests/BaqyatUITests.swift": {
+      "beforeSHA256": "ca4cde88cdd2d69e131a481ebf2695c0bb3d0de324419750a70ce9b79ff90a5d",
+      "afterSHA256": "ca4cde88cdd2d69e131a481ebf2695c0bb3d0de324419750a70ce9b79ff90a5d",
+      "unchanged": true
+    },
+    "Baqyat.xcodeproj/project.pbxproj": {
+      "beforeSHA256": "01e03f78eb4c1ba6651dec8e3f9c2598124ac70ee7eb9d00a2fed9b19ede5208",
+      "afterSHA256": "01e03f78eb4c1ba6651dec8e3f9c2598124ac70ee7eb9d00a2fed9b19ede5208",
+      "unchanged": true
+    },
+    "Baqyat.xcodeproj/xcshareddata/xcschemes/Baqyat.xcscheme": {
+      "beforeSHA256": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "afterSHA256": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "unchanged": true
+    },
+    "Baqyat.xcodeproj/xcshareddata/xcschemes/AlBaqyat AlSalehat.xcscheme": {
+      "beforeSHA256": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "afterSHA256": "5b57000768452c9cf6add00c2f056975d2f029d2e3eac743dba4ec0fcee96ff3",
+      "unchanged": true
+    },
+    "scripts/generate_project.py": {
+      "beforeSHA256": "0808d67d2e9c984c96d0c3200a649df2e5e0499bcd439636d22db024d690506d",
+      "afterSHA256": "0808d67d2e9c984c96d0c3200a649df2e5e0499bcd439636d22db024d690506d",
+      "unchanged": true
+    }
+  },
+  "imageLibraryFiles": [
+    {
+      "name": "AlBaqyat-Native-Photos-Saved.PNG",
+      "id": "libfile_95c7559678d88191b46e68d4c3d7ac80",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_95c7559678d88191b46e68d4c3d7ac80/download"
+    },
+    {
+      "name": "AlBaqyat-Iphone-Save-Image.png",
+      "id": "libfile_9ef34743929481918693354e2733143b",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_9ef34743929481918693354e2733143b/download"
+    },
+    {
+      "name": "AlBaqyat-Duo-Save-Image.png",
+      "id": "libfile_b471ba56410c8191bf531b6f3c1923ef",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_b471ba56410c8191bf531b6f3c1923ef/download"
+    },
+    {
+      "name": "AlBaqyat-Duo-Inner-Save-Image.png",
+      "id": "libfile_72347712021481918bb11f4fb840fc62",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_72347712021481918bb11f4fb840fc62/download"
+    },
+    {
+      "name": "AlBaqyat-Ipad-Save-Image.png",
+      "id": "libfile_91def0ed11248191a31bb0fb417bffa7",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_91def0ed11248191a31bb0fb417bffa7/download"
+    },
+    {
+      "name": "AlBaqyat-Photos-Denied-Handled.png",
+      "id": "libfile_f17a79d0f3a88191a63031aa15e0d126",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_f17a79d0f3a88191a63031aa15e0d126/download"
+    },
+    {
+      "name": "AlBaqyat-Share-Fixed-French.png",
+      "id": "libfile_a5428c811a008191b4b644cc92974583",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_a5428c811a008191b4b644cc92974583/download"
+    },
+    {
+      "name": "AlBaqyat-Share-Long-Page1.png",
+      "id": "libfile_f1428d113bf88191be5f9a377d6c3b5e",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_f1428d113bf88191be5f9a377d6c3b5e/download"
+    },
+    {
+      "name": "AlBaqyat-Share-Long-Page4.png",
+      "id": "libfile_011326330a24819196d88dd2343bfac0",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_011326330a24819196d88dd2343bfac0/download"
+    },
+    {
+      "name": "AlBaqyat-Save-All-Four-Images.png",
+      "id": "libfile_7f9c936e4e248191aa9b952840b68f07",
+      "downloadURL": "https://chatgpt.com/api/library/files/libfile_7f9c936e4e248191aa9b952840b68f07/download"
+    }
+  ],
+  "transientTestFindings": [
+    "Initial Duo UI test did not reveal the Close toolbar after scrolling; corrected observed toolbar/back-control reachability and passed.",
+    "Initial denial test incorrectly expected no failure message. Corrected expected localized failure state and verified preview/reopen behavior.",
+    "Intermediate lifetime test emitted a weak-variable style warning; removed unnecessary weak reference and final compilations have no Swift warnings."
+  ],
+  "limits": [
+    "Simulator-only validation; no physical-device or iOS17 runtime verification.",
+    "UIKit may retain decoded images after an activity requests them; no promise of total OS memory bound for pathological 500-page input.",
+    "No external recipient selected, no broad Photos reading, no automatic saves.",
+    "No archive/version bump/TestFlight upload/AppReview submission."
+  ]
+}

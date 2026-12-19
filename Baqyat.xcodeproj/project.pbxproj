@@ -1,0 +1,661 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		27595601CC9A060A56389AE9 /* Tests/LanguagePreferenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134BB2667CFBF8DB70F9D693 /* Tests/LanguagePreferenceTests.swift */; };
+		29F9BF5AA2595FEC2361A68B /* App/Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 424DD89AC8A76830122E2469 /* App/Resources/Assets.xcassets */; };
+		2C2302CC73177FF566754D79 /* UITests/SharingAndLanguageUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3546A1CB2DEC0B13AE94876 /* UITests/SharingAndLanguageUITests.swift */; };
+		3134D6804A963E255F3EC64D /* App/Features/ProgressViewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA090698B0DDC1A245C921E4 /* App/Features/ProgressViewScreen.swift */; };
+		39B8313988784166715B6E17 /* Tests/ImageSharingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA32E1714186D00589EA890 /* Tests/ImageSharingTests.swift */; };
+		3D036F3FCD50D1BDE0CD56B1 /* App/Resources/AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 27D5B65C2AC6A496E99D29CD /* App/Resources/AppIcon.icon */; };
+		3F496B5B150E8DF0A20EB04F /* Tests/TranslationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9CE00C4B7207BC5166F23D /* Tests/TranslationTests.swift */; };
+		467A1BA7968556F0A7B7CAFB /* App/Components/CountingHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91B826E21F6FEC65805B6FA /* App/Components/CountingHaptics.swift */; };
+		5449CC68F4402295F66D2B6F /* App/Features/ImageShareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC6F0D47495584E8A197955 /* App/Features/ImageShareView.swift */; };
+		5658122A1B5E2133B7F34C5C /* App/BaqyatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE9B6DA82F7015DA398C4F3F /* App/BaqyatApp.swift */; };
+		5801DCAC35024D18A4BF7B4C /* App/Features/LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD5971633C16EA6216F82C8 /* App/Features/LibraryView.swift */; };
+		58620D38534950E32485AF66 /* App/Features/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AACBC434B7CE8060010767D /* App/Features/SettingsView.swift */; };
+		5F47FFABE8635F84AFE22B3B /* UITests/IPadCompatibilityUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BDC0764E325CD00C79B56ED /* UITests/IPadCompatibilityUITests.swift */; };
+		74EF036CEE90CB80837B6CE4 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 8182B2E802A8AEA494385039 /* InfoPlist.strings */; };
+		85ED846807F559C0C2B0523F /* App/Models/AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E69CA27645F880F89820C5E /* App/Models/AppLanguage.swift */; };
+		960CB572307A9243ABE7066D /* App/Models/AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2B38892773B4B831BE524C /* App/Models/AppStore.swift */; };
+		9C10755AAC4EC97C75F0C669 /* UITests/BaqyatUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA22053E5DF658D4CF72854B /* UITests/BaqyatUITests.swift */; };
+		9D06E33627C0DBD93B41B89A /* App/Features/ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF7666CD1C111BC7282609B8 /* App/Features/ReaderView.swift */; };
+		A2D4F55BF59E6B4F548F3318 /* App/Components/BaqyatTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D5DF774F2A2D93AE87C04 /* App/Components/BaqyatTheme.swift */; };
+		A810DF26DD396EAA9914830B /* App/Models/UserState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D6FFEFAA93EDEE486FDF640 /* App/Models/UserState.swift */; };
+		AF4E26FC5A9C50D8E43F8101 /* App/Models/Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF0E57C1119519CE4599870 /* App/Models/Catalog.swift */; };
+		AF8BD91F8FAB0121C2CDC127 /* App/Resources/catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 7FA440A9F1AA0F4CE6128694 /* App/Resources/catalog.json */; };
+		CFF539C2B8980E8A5FE6F53C /* Tests/CounterFeedbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B705538FFB7F468DB0682D4 /* Tests/CounterFeedbackTests.swift */; };
+		D769A96E2B38599BA719C888 /* Tests/AppStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C314DDC49BEEF24AC8CA68 /* Tests/AppStoreTests.swift */; };
+		D8298395A0A694DCD90A6D40 /* Tests/TasbihPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2746A4B9D2361E57C311FC /* Tests/TasbihPersistenceTests.swift */; };
+		E1929B8868F560FC97C4E0D4 /* App/Models/DhikrImageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6394DB75E385482106CF41BC /* App/Models/DhikrImageRenderer.swift */; };
+		F51C45E6D4A16B6398CB1A28 /* UITests/TasbihPersistenceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42350D132CE25581781EADD2 /* UITests/TasbihPersistenceUITests.swift */; };
+		F8855CE2B0D7C3C94FB86878 /* App/Features/TasbihView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10F93C8B60CA592D50A074EE /* App/Features/TasbihView.swift */; };
+		FF7F3D8F3D9B3D60A4E5B3CC /* App/AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E52FC1D469B0B5889D07537 /* App/AppRootView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		80C412763891130F4805D427 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B7AE35E30B289EA3F530998C;
+			remoteInfo = Baqyat;
+		};
+		9CD9BD752BD7B27645BAC309 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B7AE35E30B289EA3F530998C;
+			remoteInfo = Baqyat;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		032D6B996D61CD0C1A59D413 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = App/Resources/fr.lproj/InfoPlist.strings; sourceTree = SOURCE_ROOT; };
+		10F93C8B60CA592D50A074EE /* App/Features/TasbihView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Features/TasbihView.swift; sourceTree = SOURCE_ROOT; };
+		134BB2667CFBF8DB70F9D693 /* Tests/LanguagePreferenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/LanguagePreferenceTests.swift; sourceTree = SOURCE_ROOT; };
+		1FF0E57C1119519CE4599870 /* App/Models/Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Models/Catalog.swift; sourceTree = SOURCE_ROOT; };
+		272D5DF774F2A2D93AE87C04 /* App/Components/BaqyatTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Components/BaqyatTheme.swift; sourceTree = SOURCE_ROOT; };
+		27D5B65C2AC6A496E99D29CD /* App/Resources/AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = App/Resources/AppIcon.icon; sourceTree = SOURCE_ROOT; };
+		2AACBC434B7CE8060010767D /* App/Features/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Features/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		2B705538FFB7F468DB0682D4 /* Tests/CounterFeedbackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/CounterFeedbackTests.swift; sourceTree = SOURCE_ROOT; };
+		2B9EF40061BB901A7EBF5753 /* BaqyatUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BaqyatUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E69CA27645F880F89820C5E /* App/Models/AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Models/AppLanguage.swift; sourceTree = SOURCE_ROOT; };
+		37C314DDC49BEEF24AC8CA68 /* Tests/AppStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/AppStoreTests.swift; sourceTree = SOURCE_ROOT; };
+		42350D132CE25581781EADD2 /* UITests/TasbihPersistenceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITests/TasbihPersistenceUITests.swift; sourceTree = SOURCE_ROOT; };
+		424DD89AC8A76830122E2469 /* App/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		49759E92FB579C1CA7786C5E /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = App/Resources/ar.lproj/InfoPlist.strings; sourceTree = SOURCE_ROOT; };
+		4A9CE00C4B7207BC5166F23D /* Tests/TranslationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/TranslationTests.swift; sourceTree = SOURCE_ROOT; };
+		4BDC0764E325CD00C79B56ED /* UITests/IPadCompatibilityUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITests/IPadCompatibilityUITests.swift; sourceTree = SOURCE_ROOT; };
+		55EFEFB27A6F8F0413CF9FDE /* BaqyatTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BaqyatTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D6FFEFAA93EDEE486FDF640 /* App/Models/UserState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Models/UserState.swift; sourceTree = SOURCE_ROOT; };
+		6394DB75E385482106CF41BC /* App/Models/DhikrImageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Models/DhikrImageRenderer.swift; sourceTree = SOURCE_ROOT; };
+		6B2746A4B9D2361E57C311FC /* Tests/TasbihPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/TasbihPersistenceTests.swift; sourceTree = SOURCE_ROOT; };
+		7AC6F0D47495584E8A197955 /* App/Features/ImageShareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Features/ImageShareView.swift; sourceTree = SOURCE_ROOT; };
+		7FA440A9F1AA0F4CE6128694 /* App/Resources/catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = App/Resources/catalog.json; sourceTree = SOURCE_ROOT; };
+		9E52FC1D469B0B5889D07537 /* App/AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AppRootView.swift; sourceTree = SOURCE_ROOT; };
+		A3546A1CB2DEC0B13AE94876 /* UITests/SharingAndLanguageUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITests/SharingAndLanguageUITests.swift; sourceTree = SOURCE_ROOT; };
+		AA22053E5DF658D4CF72854B /* UITests/BaqyatUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITests/BaqyatUITests.swift; sourceTree = SOURCE_ROOT; };
+		B8BF81E8C0E7B6836CD95275 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = App/Resources/en.lproj/InfoPlist.strings; sourceTree = SOURCE_ROOT; };
+		BFD5971633C16EA6216F82C8 /* App/Features/LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Features/LibraryView.swift; sourceTree = SOURCE_ROOT; };
+		C04B77066D5EACFA64C72B68 /* AlBaqyat AlSalehat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AlBaqyat AlSalehat.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA090698B0DDC1A245C921E4 /* App/Features/ProgressViewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Features/ProgressViewScreen.swift; sourceTree = SOURCE_ROOT; };
+		CE9B6DA82F7015DA398C4F3F /* App/BaqyatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/BaqyatApp.swift; sourceTree = SOURCE_ROOT; };
+		CF7666CD1C111BC7282609B8 /* App/Features/ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Features/ReaderView.swift; sourceTree = SOURCE_ROOT; };
+		EA2B38892773B4B831BE524C /* App/Models/AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Models/AppStore.swift; sourceTree = SOURCE_ROOT; };
+		F91B826E21F6FEC65805B6FA /* App/Components/CountingHaptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Components/CountingHaptics.swift; sourceTree = SOURCE_ROOT; };
+		FCA32E1714186D00589EA890 /* Tests/ImageSharingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/ImageSharingTests.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		904CC687D978905425A94CEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB2199A116B8C0E66A676D00 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE6A90D8E3CDE690AADC1978 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		156052F04525D0F710673CF0 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				37C314DDC49BEEF24AC8CA68 /* Tests/AppStoreTests.swift */,
+				2B705538FFB7F468DB0682D4 /* Tests/CounterFeedbackTests.swift */,
+				FCA32E1714186D00589EA890 /* Tests/ImageSharingTests.swift */,
+				134BB2667CFBF8DB70F9D693 /* Tests/LanguagePreferenceTests.swift */,
+				6B2746A4B9D2361E57C311FC /* Tests/TasbihPersistenceTests.swift */,
+				4A9CE00C4B7207BC5166F23D /* Tests/TranslationTests.swift */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		1C48CE29E4E135EE62951B22 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9E52FC1D469B0B5889D07537 /* App/AppRootView.swift */,
+				CE9B6DA82F7015DA398C4F3F /* App/BaqyatApp.swift */,
+				272D5DF774F2A2D93AE87C04 /* App/Components/BaqyatTheme.swift */,
+				F91B826E21F6FEC65805B6FA /* App/Components/CountingHaptics.swift */,
+				7AC6F0D47495584E8A197955 /* App/Features/ImageShareView.swift */,
+				BFD5971633C16EA6216F82C8 /* App/Features/LibraryView.swift */,
+				CA090698B0DDC1A245C921E4 /* App/Features/ProgressViewScreen.swift */,
+				CF7666CD1C111BC7282609B8 /* App/Features/ReaderView.swift */,
+				2AACBC434B7CE8060010767D /* App/Features/SettingsView.swift */,
+				10F93C8B60CA592D50A074EE /* App/Features/TasbihView.swift */,
+				2E69CA27645F880F89820C5E /* App/Models/AppLanguage.swift */,
+				EA2B38892773B4B831BE524C /* App/Models/AppStore.swift */,
+				1FF0E57C1119519CE4599870 /* App/Models/Catalog.swift */,
+				6394DB75E385482106CF41BC /* App/Models/DhikrImageRenderer.swift */,
+				5D6FFEFAA93EDEE486FDF640 /* App/Models/UserState.swift */,
+				27D5B65C2AC6A496E99D29CD /* App/Resources/AppIcon.icon */,
+				424DD89AC8A76830122E2469 /* App/Resources/Assets.xcassets */,
+				7FA440A9F1AA0F4CE6128694 /* App/Resources/catalog.json */,
+				8182B2E802A8AEA494385039 /* InfoPlist.strings */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		514FD8379F3D5B871ED7905C = {
+			isa = PBXGroup;
+			children = (
+				1C48CE29E4E135EE62951B22 /* App */,
+				156052F04525D0F710673CF0 /* Tests */,
+				5A349263041B6A939BD7831F /* UITests */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C04B77066D5EACFA64C72B68 /* AlBaqyat AlSalehat.app */,
+				55EFEFB27A6F8F0413CF9FDE /* BaqyatTests.xctest */,
+				2B9EF40061BB901A7EBF5753 /* BaqyatUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5A349263041B6A939BD7831F /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				AA22053E5DF658D4CF72854B /* UITests/BaqyatUITests.swift */,
+				4BDC0764E325CD00C79B56ED /* UITests/IPadCompatibilityUITests.swift */,
+				A3546A1CB2DEC0B13AE94876 /* UITests/SharingAndLanguageUITests.swift */,
+				42350D132CE25581781EADD2 /* UITests/TasbihPersistenceUITests.swift */,
+			);
+			name = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		43DBA73FAFB260EE4B6F9144 /* BaqyatUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F7FF052670E7F83AAF1D3E3 /* Build configuration list for PBXNativeTarget "BaqyatUITests" */;
+			buildPhases = (
+				F7D17F24E22E2774211590A9 /* Sources */,
+				CB2199A116B8C0E66A676D00 /* Frameworks */,
+				E35A6A915C3AC81F2CF4F8EC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6C27C5732DF083D7E1DED65 /* PBXTargetDependency */,
+			);
+			name = BaqyatUITests;
+			productName = BaqyatUITests;
+			productReference = 2B9EF40061BB901A7EBF5753 /* BaqyatUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B7AE35E30B289EA3F530998C /* Baqyat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD568976C3A991E046DEF972 /* Build configuration list for PBXNativeTarget "Baqyat" */;
+			buildPhases = (
+				AF7A6F91CBC5DA91E292B0A9 /* Sources */,
+				904CC687D978905425A94CEB /* Frameworks */,
+				FF84F688BBB3A929DCEF8685 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Baqyat;
+			productName = "AlBaqyat AlSalehat";
+			productReference = C04B77066D5EACFA64C72B68 /* AlBaqyat AlSalehat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BD8A74438E157CFFBB4E226B /* BaqyatTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 857DE1AA1891FCC8F30837A5 /* Build configuration list for PBXNativeTarget "BaqyatTests" */;
+			buildPhases = (
+				2BF6DE558DDF1FA954A6821F /* Sources */,
+				EE6A90D8E3CDE690AADC1978 /* Frameworks */,
+				EB1FACDD527CEB95FA398D0B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				574BF6E2499FBD928539F454 /* PBXTargetDependency */,
+			);
+			name = BaqyatTests;
+			productName = BaqyatTests;
+			productReference = 55EFEFB27A6F8F0413CF9FDE /* BaqyatTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					43DBA73FAFB260EE4B6F9144 = {
+						TestTargetID = B7AE35E30B289EA3F530998C;
+					};
+					BD8A74438E157CFFBB4E226B = {
+						TestTargetID = B7AE35E30B289EA3F530998C;
+					};
+				};
+			};
+			buildConfigurationList = 84BBAC37BE387BB883EA01D5 /* Build configuration list for PBXProject "Baqyat" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ar,
+				en,
+				fr,
+				Base,
+			);
+			mainGroup = 514FD8379F3D5B871ED7905C;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B7AE35E30B289EA3F530998C /* Baqyat */,
+				BD8A74438E157CFFBB4E226B /* BaqyatTests */,
+				43DBA73FAFB260EE4B6F9144 /* BaqyatUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E35A6A915C3AC81F2CF4F8EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EB1FACDD527CEB95FA398D0B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF84F688BBB3A929DCEF8685 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D036F3FCD50D1BDE0CD56B1 /* App/Resources/AppIcon.icon in Resources */,
+				29F9BF5AA2595FEC2361A68B /* App/Resources/Assets.xcassets in Resources */,
+				AF8BD91F8FAB0121C2CDC127 /* App/Resources/catalog.json in Resources */,
+				74EF036CEE90CB80837B6CE4 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2BF6DE558DDF1FA954A6821F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D769A96E2B38599BA719C888 /* Tests/AppStoreTests.swift in Sources */,
+				CFF539C2B8980E8A5FE6F53C /* Tests/CounterFeedbackTests.swift in Sources */,
+				39B8313988784166715B6E17 /* Tests/ImageSharingTests.swift in Sources */,
+				27595601CC9A060A56389AE9 /* Tests/LanguagePreferenceTests.swift in Sources */,
+				D8298395A0A694DCD90A6D40 /* Tests/TasbihPersistenceTests.swift in Sources */,
+				3F496B5B150E8DF0A20EB04F /* Tests/TranslationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7A6F91CBC5DA91E292B0A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF7F3D8F3D9B3D60A4E5B3CC /* App/AppRootView.swift in Sources */,
+				5658122A1B5E2133B7F34C5C /* App/BaqyatApp.swift in Sources */,
+				A2D4F55BF59E6B4F548F3318 /* App/Components/BaqyatTheme.swift in Sources */,
+				467A1BA7968556F0A7B7CAFB /* App/Components/CountingHaptics.swift in Sources */,
+				5449CC68F4402295F66D2B6F /* App/Features/ImageShareView.swift in Sources */,
+				5801DCAC35024D18A4BF7B4C /* App/Features/LibraryView.swift in Sources */,
+				3134D6804A963E255F3EC64D /* App/Features/ProgressViewScreen.swift in Sources */,
+				9D06E33627C0DBD93B41B89A /* App/Features/ReaderView.swift in Sources */,
+				58620D38534950E32485AF66 /* App/Features/SettingsView.swift in Sources */,
+				F8855CE2B0D7C3C94FB86878 /* App/Features/TasbihView.swift in Sources */,
+				85ED846807F559C0C2B0523F /* App/Models/AppLanguage.swift in Sources */,
+				960CB572307A9243ABE7066D /* App/Models/AppStore.swift in Sources */,
+				AF4E26FC5A9C50D8E43F8101 /* App/Models/Catalog.swift in Sources */,
+				E1929B8868F560FC97C4E0D4 /* App/Models/DhikrImageRenderer.swift in Sources */,
+				A810DF26DD396EAA9914830B /* App/Models/UserState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7D17F24E22E2774211590A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C10755AAC4EC97C75F0C669 /* UITests/BaqyatUITests.swift in Sources */,
+				5F47FFABE8635F84AFE22B3B /* UITests/IPadCompatibilityUITests.swift in Sources */,
+				2C2302CC73177FF566754D79 /* UITests/SharingAndLanguageUITests.swift in Sources */,
+				F51C45E6D4A16B6398CB1A28 /* UITests/TasbihPersistenceUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		574BF6E2499FBD928539F454 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B7AE35E30B289EA3F530998C /* Baqyat */;
+			targetProxy = 80C412763891130F4805D427 /* PBXContainerItemProxy */;
+		};
+		F6C27C5732DF083D7E1DED65 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B7AE35E30B289EA3F530998C /* Baqyat */;
+			targetProxy = 9CD9BD752BD7B27645BAC309 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8182B2E802A8AEA494385039 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				49759E92FB579C1CA7786C5E /* ar */,
+				B8BF81E8C0E7B6836CD95275 /* en */,
+				032D6B996D61CD0C1A59D413 /* fr */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		00E8BAEBA81FEE3E2DB34B87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9QJT6B4JKB;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.abdullah4.baqyat.redevelopment;
+				PRODUCT_MODULE_NAME = Baqyat;
+				PRODUCT_NAME = "AlBaqyat AlSalehat";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		150864764DDD8D2B74F799F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9QJT6B4JKB;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.abdullah4.baqyat.redevelopment.baqyatuitests;
+				PRODUCT_MODULE_NAME = BaqyatUITests;
+				PRODUCT_NAME = BaqyatUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Baqyat;
+			};
+			name = Release;
+		};
+		1818BBF6E031551FE4F88EC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9QJT6B4JKB;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.abdullah4.baqyat.redevelopment;
+				PRODUCT_MODULE_NAME = Baqyat;
+				PRODUCT_NAME = "AlBaqyat AlSalehat";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3AB220B4466CFAB8F0AB13D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9QJT6B4JKB;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.abdullah4.baqyat.redevelopment.baqyattests;
+				PRODUCT_MODULE_NAME = BaqyatTests;
+				PRODUCT_NAME = BaqyatTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlBaqyat AlSalehat.app/AlBaqyat AlSalehat";
+			};
+			name = Release;
+		};
+		835FEE15333CCA97C2D8C754 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9QJT6B4JKB;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.abdullah4.baqyat.redevelopment.baqyattests;
+				PRODUCT_MODULE_NAME = BaqyatTests;
+				PRODUCT_NAME = BaqyatTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlBaqyat AlSalehat.app/AlBaqyat AlSalehat";
+			};
+			name = Debug;
+		};
+		A9497CE23FDDC0787512981E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A9DD297AC466B8C891118663 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		F2BD21C31C256458698310E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9QJT6B4JKB;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LM_SKIP_METADATA_EXTRACTION = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.abdullah4.baqyat.redevelopment.baqyatuitests;
+				PRODUCT_MODULE_NAME = BaqyatUITests;
+				PRODUCT_NAME = BaqyatUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Baqyat;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4F7FF052670E7F83AAF1D3E3 /* Build configuration list for PBXNativeTarget "BaqyatUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2BD21C31C256458698310E9 /* Debug */,
+				150864764DDD8D2B74F799F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84BBAC37BE387BB883EA01D5 /* Build configuration list for PBXProject "Baqyat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9497CE23FDDC0787512981E /* Debug */,
+				A9DD297AC466B8C891118663 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		857DE1AA1891FCC8F30837A5 /* Build configuration list for PBXNativeTarget "BaqyatTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				835FEE15333CCA97C2D8C754 /* Debug */,
+				3AB220B4466CFAB8F0AB13D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CD568976C3A991E046DEF972 /* Build configuration list for PBXNativeTarget "Baqyat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E8BAEBA81FEE3E2DB34B87 /* Debug */,
+				1818BBF6E031551FE4F88EC4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

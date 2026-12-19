@@ -1,0 +1,38 @@
+{
+  "names": {
+    "ar": "الباقيات الصالحات",
+    "en": "AlBaqyat AlSalehat"
+  },
+  "palette": {
+    "tealDeep": "#06473F",
+    "teal": "#075D50",
+    "tealBright": "#08725F",
+    "ivory": "#F4F0D7",
+    "sage": "#B8D8B9",
+    "gold": "#E9BC72"
+  },
+  "placements": {
+    "header": {
+      "width": 3840,
+      "height": 1646,
+      "safeArea": [1097, 493, 2743, 1154],
+      "markScale": 0.75,
+      "markCenterY": 823,
+      "textCenterY": 823,
+      "maximumTextWidth": 1080,
+      "arabicFontSize": 162,
+      "englishFontSize": 124
+    },
+    "search": {
+      "width": 3840,
+      "height": 2560,
+      "safeArea": [836, 765, 3004, 1795],
+      "markScale": 0.95,
+      "markCenterY": 1100,
+      "textCenterY": 1638,
+      "maximumTextWidth": 1900,
+      "arabicFontSize": 230,
+      "englishFontSize": 190
+    }
+  }
+}

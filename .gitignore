@@ -7,3 +7,9 @@ xcuserdata/
 analysis/content/*.realm*
 analysis/content/node_modules/
 analysis/rea/selected-ui.app/
+# Added with the orchestrator's files, 19 December 2026.
+.derived/
+DerivedData/
+*.xcresult
+__pycache__/
+Design/StoreScreenshots/

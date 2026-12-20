@@ -543,6 +543,41 @@ extension AppStoreTests {
         XCTAssertEqual(unreviewed.entries(in: category.id), [changedSource])
     }
 
+    func testSearchComparesWordsAloneWhateverPunctuationAndSpacingSeparateThem() {
+        let category = DhikrCategory(id: "sample.category", title: "sample", parentID: nil)
+        let punctuated = DhikrEntry(id: "sample.punctuated", categoryIDs: [category.id], title: "first",
+                                    text: "blue river, stone: wind\nrain \"cloud\" (field)")
+        let plain = DhikrEntry(id: "sample.plain", categoryIDs: [category.id], title: "second",
+                               text: "blue river stone wind rain cloud field")
+        let other = DhikrEntry(id: "sample.other", categoryIDs: [category.id], title: "third",
+                               text: "blue stone river")
+        let catalog = Catalog(schemaVersion: 1, categories: [category], entries: [punctuated, plain, other])
+
+        for query in ["blue river stone wind", "blue  river   stone wind", "blue river, stone: wind",
+                      "  blue\nriver stone\twind  ", "\"blue\" river (stone) wind"] {
+            XCTAssertEqual(catalog.search(query).map(\.id), ["sample.punctuated", "sample.plain"], query)
+        }
+        XCTAssertEqual(catalog.search("rain cloud field").map(\.id), ["sample.punctuated", "sample.plain"])
+        XCTAssertEqual(catalog.search("river stone").map(\.id), ["sample.punctuated", "sample.plain"])
+        XCTAssertEqual(catalog.search("ver sto").map(\.id), ["sample.punctuated", "sample.plain"],
+                       "Parts of words still match.")
+        XCTAssertEqual(catalog.search("stone river").map(\.id), ["sample.other"], "Word order still matters.")
+        XCTAssertTrue(catalog.search("").isEmpty)
+        XCTAssertTrue(catalog.search("   \n ").isEmpty)
+        XCTAssertTrue(catalog.search(",:;()\"").isEmpty)
+    }
+
+    func testShippedCatalogSearchFindsAPhraseWithoutItsCommasAndWithExtraSpaces() throws {
+        let catalog = try reviewedCatalog()
+        let phrase = "لا اله الا الله وحده لا شريك له له الملك"
+        XCTAssertGreaterThanOrEqual(catalog.search(phrase).count, 20)
+        XCTAssertEqual(catalog.search(phrase.replacingOccurrences(of: " ", with: "  ")).map(\.id),
+                       catalog.search(phrase).map(\.id))
+        let single = catalog.search("سبحان الله وبحمده")
+        XCTAssertFalse(single.isEmpty)
+        XCTAssertEqual(catalog.search("سبحان الله  وبحمده").map(\.id), single.map(\.id))
+    }
+
     func testDifferentSurahsRidingStagesAndPrayerCountSchemesRemainDistinct() throws {
         let catalog = try reviewedCatalog()
         for categoryID in ["category-137", "category-141"] {

@@ -277,11 +277,11 @@ struct Catalog: Codable {
     ]
 
     func search(_ query: String) -> [DhikrEntry] {
-        let needle = query.searchKey
+        let needle = query.searchWords
         guard !needle.isEmpty else { return [] }
         return availableEntries.filter { entry in
             let texts = [entry.title, entry.text, entry.readingText] + Array((entry.translations ?? [:]).values)
-            return texts.contains { $0.searchKey.contains(needle) }
+            return texts.contains { $0.searchWords.contains(needle) }
         }
     }
 
@@ -303,6 +303,13 @@ extension String {
         String(String.UnicodeScalarView(unicodeScalars.filter {
             ![Unicode.GeneralCategory.nonspacingMark, .spacingMark, .enclosingMark].contains($0.properties.generalCategory)
         }))
+    }
+
+    /// The words of `searchKey` alone: every run of characters that are neither letters nor numbers is one space.
+    var searchWords: String {
+        searchKey
+            .split(whereSeparator: { !$0.isLetter && !$0.isNumber })
+            .joined(separator: " ")
     }
 
     var searchKey: String {

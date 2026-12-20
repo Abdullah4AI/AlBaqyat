@@ -213,7 +213,7 @@ final class TranslationTests: XCTestCase {
             let tahlil = try XCTUnwrap(catalog.availableEntries.first { $0.id == "\(parentID)-tahlil" })
             for language in AppLanguage.allCases {
                 let instruction = try XCTUnwrap(language.splitCountingInstruction(for: triad))
-                XCTAssertTrue(instruction.contains(100.formatted()))
+                XCTAssertTrue(instruction.contains(100.formatted(.number.locale(language.locale))))
                 XCTAssertTrue(instruction.contains(language.text("كل صيغة", "each formula", "chaque formule")))
                 XCTAssertTrue(instruction.contains(language.text("الصيغ الثلاث", "all three", "les trois")))
                 let triadSections = language.sharingText(for: triad).components(separatedBy: "\n\n")
@@ -228,6 +228,16 @@ final class TranslationTests: XCTestCase {
                     XCTAssertTrue(originalShare.contains(try XCTUnwrap(parent.translatedText(for: language.code))))
                 }
             }
+        }
+    }
+
+    func testSplitCountingInstructionWritesTargetInAppLanguageDigits() throws {
+        let triad = DhikrEntry(id: "zekr-493-triad", categoryIDs: ["sample"], title: "عنوان اختبار",
+                               text: "نص اختبار", targetCount: 1000)
+        for language in AppLanguage.allCases {
+            let instruction = try XCTUnwrap(language.splitCountingInstruction(for: triad))
+            XCTAssertTrue(instruction.contains(1000.formatted(.number.locale(language.locale))),
+                          "\(language.code): \(instruction)")
         }
     }
 

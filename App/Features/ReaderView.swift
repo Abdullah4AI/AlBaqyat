@@ -196,10 +196,10 @@ struct DhikrCard: View {
                     Text(store.language.text("العدد السابق اليوم للنص المجموع", "Today's previous combined count", "Ancien compte groupé du jour"))
                         .fontWeight(.semibold)
                     if legacy.categoryCount > 0 {
-                        Text(store.language.text("في هذه الفئة: \(legacy.categoryCount.formatted())", "In this category: \(legacy.categoryCount.formatted())", "Dans cette catégorie : \(legacy.categoryCount.formatted())"))
+                        Text(store.language.text("في هذه الفئة: \(legacy.categoryCount.formatted(.number.locale(store.language.locale)))", "In this category: \(legacy.categoryCount.formatted(.number.locale(store.language.locale)))", "Dans cette catégorie : \(legacy.categoryCount.formatted(.number.locale(store.language.locale)))"))
                     }
                     if legacy.unscopedCount > 0 {
-                        Text(store.language.text("من العداد القديم: \(legacy.unscopedCount.formatted())", "From the earlier counter: \(legacy.unscopedCount.formatted())", "Du compteur antérieur : \(legacy.unscopedCount.formatted())"))
+                        Text(store.language.text("من العداد القديم: \(legacy.unscopedCount.formatted(.number.locale(store.language.locale)))", "From the earlier counter: \(legacy.unscopedCount.formatted(.number.locale(store.language.locale)))", "Du compteur antérieur : \(legacy.unscopedCount.formatted(.number.locale(store.language.locale)))"))
                     }
                     Text(store.language.text("تقدّمك السابق محفوظ. لكل جزء عدّه المستقل الآن.", "Your previous progress is preserved. Each part now has its own counter.", "Votre progression précédente est conservée. Chaque partie a maintenant son compteur."))
                 }
@@ -225,7 +225,7 @@ struct DhikrCard: View {
                     }
                     Spacer(minLength: 0)
                     if let target = entry.targetCount {
-                        Text("\(count.formatted()) / \(target.formatted())")
+                        Text("\(count.formatted(.number.locale(store.language.locale))) / \(target.formatted(.number.locale(store.language.locale)))")
                             .font(.title3.weight(.semibold)).monospacedDigit()
                     }
                 }
@@ -255,9 +255,9 @@ struct DhikrCard: View {
 
     private var counterDescription: String {
         if let target = entry.targetCount {
-            return store.language.text("\(count.formatted()) من \(target.formatted())", "\(count.formatted()) of \(target.formatted())", "\(count.formatted()) sur \(target.formatted())")
+            return store.language.text("\(count.formatted(.number.locale(store.language.locale))) من \(target.formatted(.number.locale(store.language.locale)))", "\(count.formatted(.number.locale(store.language.locale))) of \(target.formatted(.number.locale(store.language.locale)))", "\(count.formatted(.number.locale(store.language.locale))) sur \(target.formatted(.number.locale(store.language.locale)))")
         }
-        return store.language.text("\(count.formatted()) · عدّ حر", "\(count.formatted()) · Free count", "\(count.formatted()) · Compteur libre")
+        return store.language.text("\(count.formatted(.number.locale(store.language.locale))) · عدّ حر", "\(count.formatted(.number.locale(store.language.locale))) · Free count", "\(count.formatted(.number.locale(store.language.locale))) · Compteur libre")
     }
 
     private var sourceButton: some View {

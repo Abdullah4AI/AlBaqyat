@@ -58,9 +58,9 @@ enum AppLanguage: String, Codable, CaseIterable, Identifiable {
 
     func splitCountingInstruction(for entry: DhikrEntry) -> String? {
         guard entry.splitComponentRole == .triad, let target = entry.targetCount else { return nil }
-        return text("كرّر كل صيغة \(target.formatted()) مرة. عُدّ مرة بعد قول الصيغ الثلاث.",
-                    "Repeat each formula \(target.formatted()) times. Count once after saying all three.",
-                    "Répétez chaque formule \(target.formatted()) fois. Comptez une fois après avoir dit les trois.")
+        return text("كرّر كل صيغة \(target.formatted(.number.locale(locale))) مرة. عُدّ مرة بعد قول الصيغ الثلاث.",
+                    "Repeat each formula \(target.formatted(.number.locale(locale))) times. Count once after saying all three.",
+                    "Répétez chaque formule \(target.formatted(.number.locale(locale))) fois. Comptez une fois après avoir dit les trois.")
     }
 
     func sharingText(for entry: DhikrEntry, title: String? = nil, bundle: Bundle = .main) -> String {

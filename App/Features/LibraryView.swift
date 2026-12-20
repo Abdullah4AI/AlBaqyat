@@ -141,7 +141,7 @@ struct LibraryView: View {
 
     private func searchResults(usesGrid: Bool) -> some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text(store.language.text("النتائج · \(filteredEntries.count.formatted())", "Results · \(filteredEntries.count.formatted())", "Résultats · \(filteredEntries.count.formatted())"))
+            Text(store.language.text("النتائج · \(filteredEntries.count.formatted(.number.locale(store.language.locale)))", "Results · \(filteredEntries.count.formatted(.number.locale(store.language.locale)))", "Résultats · \(filteredEntries.count.formatted(.number.locale(store.language.locale)))"))
                 .font(.headline).accessibilityAddTraits(.isHeader)
             if filteredEntries.isEmpty {
                 ContentUnavailableView(store.language.text("لا توجد نتائج", "No results", "Aucun résultat"), systemImage: "magnifyingglass")

@@ -159,6 +159,48 @@ final class TasbihPersistenceTests: XCTestCase {
         }
     }
 
+    func testSavedStateWithUnknownAppearanceOpensWithSystemAppearanceAndEverythingElseKept() throws {
+        try assertStateOpensWithSystemAppearance(editing: { $0["appearance"] = "sepia-from-a-later-version" })
+    }
+
+    func testSavedStateWithoutAppearanceOpensWithSystemAppearanceAndEverythingElseKept() throws {
+        try assertStateOpensWithSystemAppearance(editing: { $0["appearance"] = nil })
+    }
+
+    private func assertStateOpensWithSystemAppearance(
+        editing edit: (inout [String: Any]) -> Void,
+        file: StaticString = #filePath, line: UInt = #line
+    ) throws {
+        var saved = UserState()
+        saved.tasbihCount = 12
+        saved.tasbihGoal = 100
+        saved.favorites = ["favorite-record"]
+        saved.appearance = .dark
+        var object = try XCTUnwrap(
+            JSONSerialization.jsonObject(with: JSONEncoder().encode(saved)) as? [String: Any],
+            file: file, line: line)
+        XCTAssertEqual(object["appearance"] as? String, "dark", file: file, line: line)
+        edit(&object)
+        let data = try JSONSerialization.data(withJSONObject: object)
+
+        let decoded = try JSONDecoder().decode(UserState.self, from: data)
+        var expected = saved
+        expected.appearance = .system
+        XCTAssertEqual(decoded, expected, file: file, line: line)
+
+        try withTemporaryStateFile { url in
+            try FileManager.default.createDirectory(
+                at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try data.write(to: url)
+            let store = AppStore(catalog: .empty, persistenceURL: url, now: { self.fixedDate })
+            XCTAssertNil(store.storageError, file: file, line: line)
+            XCTAssertEqual(store.state.appearance, .system, file: file, line: line)
+            XCTAssertEqual(store.state.tasbihCount, 12, file: file, line: line)
+            XCTAssertEqual(store.state.tasbihGoal, 100, file: file, line: line)
+            XCTAssertEqual(store.state.favorites, ["favorite-record"], file: file, line: line)
+        }
+    }
+
     private func savedState(at url: URL) throws -> UserState {
         try JSONDecoder().decode(UserState.self, from: Data(contentsOf: url))
     }

@@ -56,7 +56,8 @@ struct UserState: Codable, Equatable {
         dailyTotals = try values.decode([String: Int].self, forKey: .dailyTotals)
         textSize = try values.decode(Double.self, forKey: .textSize)
         showDiacritics = try values.decode(Bool.self, forKey: .showDiacritics)
-        appearance = try values.decode(AppAppearance.self, forKey: .appearance)
+        let savedAppearance = try values.decodeIfPresent(String.self, forKey: .appearance)
+        appearance = savedAppearance.flatMap(AppAppearance.init(rawValue:)) ?? .system
         hapticsEnabled = try values.decode(Bool.self, forKey: .hapticsEnabled)
         let savedLanguage = try values.decodeIfPresent(String.self, forKey: .language)
         language = savedLanguage.flatMap(AppLanguage.init(rawValue:)) ?? .ar

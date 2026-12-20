@@ -299,8 +299,34 @@ final class ImageSharingTests: XCTestCase {
         XCTAssertEqual(document.arabicText, "نص للاختبار")
         XCTAssertTrue(document.fullText.hasPrefix("اختبار\nنص للاختبار"))
         XCTAssertFalse(document.fullText.contains("النص العربي"))
-        XCTAssertTrue(document.fullText.contains("لا يوجد مرجع إضافي"))
+        XCTAssertTrue(document.fullText.contains("Aucune référence supplémentaire"))
         try assertContiguousContent(document)
+    }
+
+    func testSourceLabelAndMissingSourceSentenceFollowTheImageLanguage() throws {
+        let labels = ["ar": "المصدر", "en": "Source", "fr": "Source"]
+        let missing = [
+            "ar": "لا يوجد مرجع إضافي في بيانات المصدر.",
+            "en": "No additional citation was supplied in the original content.",
+            "fr": "Aucune référence supplémentaire ne figure dans le contenu original."
+        ]
+        let sourceText = "مرجع اختبار فقط"
+        for code in ["ar", "en", "fr"] {
+            let withSource = try DhikrImageRenderer.layout(entry: fixture(arabic: "نص للاختبار", source: sourceText),
+                                                           title: "اختبار", languageCode: code)
+            let lines = withSource.fullText.components(separatedBy: "\n")
+            XCTAssertTrue(lines.contains(labels[code]!), "label of \(code)")
+            XCTAssertTrue(withSource.fullText.hasSuffix(sourceText), "source ends \(code)")
+            XCTAssertFalse(withSource.fullText.contains(missing[code]!), "no sentence \(code)")
+
+            let withoutSource = try DhikrImageRenderer.layout(entry: fixture(arabic: "نص للاختبار", source: nil),
+                                                              title: "اختبار", languageCode: code)
+            XCTAssertTrue(withoutSource.fullText.hasSuffix(missing[code]!), "sentence ends \(code)")
+            if code != "ar" {
+                XCTAssertFalse(withoutSource.fullText.contains("لا يوجد مرجع إضافي"), "Arabic leaked \(code)")
+                XCTAssertFalse(withSource.fullText.contains("المصدر"), "Arabic label leaked \(code)")
+            }
+        }
     }
 
     func testCombiningMarksEmojiAndLongUnbrokenTextAreNotLost() throws {

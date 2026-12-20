@@ -102,10 +102,18 @@ enum DhikrImageRenderer {
             append(instruction, to: content, font: .systemFont(ofSize: 28),
                    direction: language.isArabic ? .rightToLeft : .leftToRight, color: teal)
         }
-        append("المصدر", to: content, font: .systemFont(ofSize: 27, weight: .semibold), direction: .rightToLeft, color: teal)
+        let textDirection: NSWritingDirection = language.isArabic ? .rightToLeft : .leftToRight
+        append(language.text("المصدر", "Source", "Source"), to: content,
+               font: .systemFont(ofSize: 27, weight: .semibold), direction: textDirection, color: teal)
         let source = entry.source.flatMap { $0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? nil : $0 }
-        append(source ?? "لا يوجد مرجع إضافي في بيانات المصدر.", to: content,
-               font: .systemFont(ofSize: 31), direction: .rightToLeft, separator: "")
+        if let source {
+            append(source, to: content, font: .systemFont(ofSize: 31), direction: .rightToLeft, separator: "")
+        } else {
+            append(language.text("لا يوجد مرجع إضافي في بيانات المصدر.",
+                                 "No additional citation was supplied in the original content.",
+                                 "Aucune référence supplémentaire ne figure dans le contenu original."),
+                   to: content, font: .systemFont(ofSize: 31), direction: textDirection, separator: "")
+        }
 
         // Fail explicitly on pathological input instead of silently discarding pages.
         guard content.length <= 1_000_000 else { throw RenderingError.tooMuchText }

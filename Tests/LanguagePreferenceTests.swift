@@ -47,4 +47,29 @@ final class LanguagePreferenceTests: XCTestCase {
         previousState.language = .ar
         XCTAssertEqual(restored, previousState, "Adding a language preference must preserve previously saved user state.")
     }
+
+    func testArabicEntryCountFollowsArabicGrammar() {
+        let expected: [(Int, String)] = [
+            (0, "0 ذكر"), (1, "ذكر واحد"), (2, "ذكران"),
+            (3, "3 أذكار"), (10, "10 أذكار"),
+            (11, "11 ذكرًا"), (33, "33 ذكرًا"), (99, "99 ذكرًا"),
+            (100, "100 ذكر"), (101, "101 ذكر"), (102, "102 ذكر"),
+            (103, "103 أذكار"), (111, "111 ذكرًا")
+        ]
+        for (count, text) in expected {
+            XCTAssertEqual(AppLanguage.ar.entryCount(count), text, "Arabic count \(count)")
+        }
+    }
+
+    func testEnglishEntryCountUsesSingularOnlyForOne() {
+        XCTAssertEqual(AppLanguage.en.entryCount(0), "0 entries")
+        XCTAssertEqual(AppLanguage.en.entryCount(1), "1 entry")
+        XCTAssertEqual(AppLanguage.en.entryCount(2), "2 entries")
+    }
+
+    func testFrenchEntryCountUsesSingularForZeroAndOne() {
+        XCTAssertEqual(AppLanguage.fr.entryCount(0), "0 texte")
+        XCTAssertEqual(AppLanguage.fr.entryCount(1), "1 texte")
+        XCTAssertEqual(AppLanguage.fr.entryCount(2), "2 textes")
+    }
 }

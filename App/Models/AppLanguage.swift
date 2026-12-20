@@ -25,6 +25,28 @@ enum AppLanguage: String, Codable, CaseIterable, Identifiable {
         }
     }
 
+    /// The number of texts on a page, worded by the grammar of the app's language.
+    func entryCount(_ count: Int) -> String {
+        let number = count.formatted(.number.locale(locale))
+        switch self {
+        case .ar:
+            if count == 1 { return "ذكر واحد" }
+            if count == 2 { return "ذكران" }
+            let lastTwo = abs(count) % 100
+            let word: String
+            switch lastTwo {
+            case 3...10: word = "أذكار"
+            case 11...99: word = "ذكرًا"
+            default: word = "ذكر"
+            }
+            return "\(number) \(word)"
+        case .en:
+            return "\(number) \(count == 1 ? "entry" : "entries")"
+        case .fr:
+            return "\(number) \(abs(count) < 2 ? "texte" : "textes")"
+        }
+    }
+
     /// Share the installed app's version, independently of editions cited in the content.
     func shareAttribution(bundle: Bundle = .main) -> String {
         guard let version = (bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String)?

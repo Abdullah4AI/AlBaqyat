@@ -121,7 +121,7 @@ private struct ReaderHeader: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text(title).font(.largeTitle.weight(.bold)).fixedSize(horizontal: false, vertical: true)
-            Text(store.language.text("\(count.formatted()) ذكرًا", "\(count.formatted()) \(count == 1 ? "entry" : "entries")", "\(count.formatted()) \(count == 1 ? "texte" : "textes")"))
+            Text(store.language.entryCount(count))
                 .font(.subheadline).foregroundStyle(.secondary)
         }
         .padding(.bottom, 4)
